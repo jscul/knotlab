@@ -742,6 +742,7 @@ evidence: results and their status come from the records each entry links.
 | [A684](#a684--witness-counts-as-the-laws-own-data) | Witness counts as the law's own data | reading | Assumed |
 | [A685](#a685--test-other-rules-on-the-laws-own-wirings) | Test other rules on the law's own wirings | scaffold | Assumed |
 | [A686](#a686--compare-tables-of-different-rules-name-for-name) | Compare tables of different rules name for name | scaffold | Assumed |
+| [A687](#a687--read-the-rough-weaves-selvage-as-a-walk-with-a-drift-set-by-its-length-alone) | Read the rough weave's selvage as a walk with a drift set by its length alone | scaffold | Under challenge |
 
 ## Entries
 
@@ -11826,3 +11827,14 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** A reading in which names carry no identity beyond their knot would compare up to renaming; under it nothing through 28 names is separated.
 - **History.**
   - 2026-12-18 · Adopted for KEEP-LINKS-20261218-001 after its referee.
+
+### A687 · Read the rough weave's selvage as a walk with a drift set by its length alone
+
+**Under challenge** · 2026-12-18 · scaffold
+
+- **Statement.** The rough weave's selvage length L is read as a walk whose drift depends on L alone (averaged over its visits to each length, with a floor of four), so that a recurrence test such as Lamperti's applies and height is read as the sum of dn/L.
+- **Why.** Adopted on 2026-12-18 for SELVAGE-WALK-20261218-001 to test the advisor's reading of why the weave's step balls follow the local shell size. Height does follow the sum of dn/L with one constant c of about 0.6 at four weights.
+- **Rests on it.** [Selvage walk](../research/SELVAGE-WALK-20261218-001/finding.md): the short-selvage coefficient is indistinguishable from zero within the measured weights, far below the 1/2 the test needs.
+- **Challenge.** The drift also depends on the number of closes C (variance of C given L about 0.18L), the walk returns to short selvages more often than a walk set by L alone predicts, and the frozen test found the seed's heights not explained by L alone. A model with C as a second coordinate is the next reading.
+- **History.**
+  - 2026-12-18 · Adopted and put under challenge by its own frozen verdict ("not L alone"), upheld by the referee.

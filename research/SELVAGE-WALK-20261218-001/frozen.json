@@ -1,0 +1,19 @@
+{
+ "frozen_utc": "2026-12-18T05:12:27+00:00",
+ "sha256": {
+  "preregistration.md": "1d759fb1800af56b971fd4b8d2a3e719c45d682adacfbcb3e1a7848931edaee9",
+  "code/analysis.py": "ac8499e12bed870d8f21ab9611e23c3cb91c3bc910167348345cd7a1df07afd1",
+  "code/lwalk.cpp": "c7ef27c1b39edc9f12a12c508b683134de9d837d35fe2ff26e495e228d9982a3",
+  "code/run_above.py": "dc8d2f9167439fb12ddf45719b9450643ccf6d02678be79616f6c22ac2dd9114",
+  "WEAVE-ROOTS weave_roots.cpp": "bb0ac23bc9b23eaee876341984633c09ed3f9d77ca09e2a9af0f6363568311f2",
+  "WEAVE-ROOTS run.py": "f7a95c8eb138323d06c50e8728eb5476fe65d1e89ff0cca0f6ac7c2396f2236f",
+  "archived accretion.cpp": "517daded10be13dc113558695ac2e40cbdfd3f66d38ccc931d18ff62616f4034",
+  "WEAVE-ROOTS heldout_manifest.json": "6f4d29f5c5ed3c2f94c7e2e55cf1f50499226ff823f5b8a864165da7a748a7b1",
+  "WEAVE-ROOTS discovery_manifest.json": "29d13b81329d1a1092be1a3f42e0ef1559e9ba274a3c87f3f97db33f13cfc484"
+ },
+ "binaries": {
+  "weave_roots": "719b07246a00939da48894c10ba9053f6c4b4858f0085767ba2488406f57b46b",
+  "lwalk": "c8284a28b87ede23469c3f0729aed0d03cbd04995a8a5b9e249c64fd46fca1c7"
+ },
+ "build": "g++ -std=c++20 -O3 -Wall -Wextra -pedantic (weave_roots); g++ -std=c++20 -O3 -march=native -Wall -Wextra -pedantic (lwalk)"
+}

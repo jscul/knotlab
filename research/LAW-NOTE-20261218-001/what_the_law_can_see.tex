@@ -1,0 +1,676 @@
+\documentclass[11pt,letterpaper]{article}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\usepackage[margin=1in,headheight=15pt,headsep=18pt,footskip=34pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,microtype,fancyhdr,xcolor,enumitem}
+\usepackage{libertine}
+\usepackage[scale=.94]{sourcesanspro}
+\usepackage{inconsolata}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142D36}
+\definecolor{teal}{HTML}{086455}
+\definecolor{muted}{HTML}{465D65}
+\hypersetup{colorlinks=true,allcolors=teal,pdftitle={What the Law Can See},
+ pdfsubject={Missing tables, the menu and what growth reads in an eight-name law},
+ pdfauthor={John Cullen},pdfkeywords={Prespatial Labs, logical knot, missing table, hank tree, Pfaffian, delta-matroid}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{.3pt}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}PRESPATIAL LABS}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}What the Law Can See}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}Draft, not published\quad / \quad 18 December 2026}
+\fancyfoot[R]{\footnotesize\sffamily\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\heading}[2]{{\sffamily\bfseries\color{teal}\small #1\par}
+ {\sffamily\bfseries\color{ink}\LARGE #2\par}\smallskip}
+\newcommand{\sub}[1]{\par\medskip{\sffamily\bfseries\large\color{teal}#1}\par}
+\newcommand{\base}{https://github.com/jscul/knotlab/blob/ea6e3a2571781969c524b9d9dca6beb3f85b119f/research}
+\newcommand{\source}[2]{\href{\base/#1}{#2}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\X}{\mathbin{\oplus}}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\qedsym}{\hfill$\square$}
+\newcommand{\claim}[1]{\textbf{#1}\ }
+\begin{document}
+\color{ink}
+\thispagestyle{empty}
+{\sffamily\small\bfseries\color{teal}PRESPATIAL LABS\hfill DRAFT, NOT PUBLISHED}
+\par\vspace{10pt}\hrule\vspace{18pt}
+{\sffamily\bfseries\fontsize{31}{35}\selectfont What the Law Can See\par}
+{\sffamily\Large Missing tables, the menu and what growth reads in an eight-name law\par}
+\vspace{10pt}
+{\sffamily\Large\bfseries John Cullen}\quad
+{\sffamily\color{muted}Prespatial Labs\quad / \quad 18 December 2026}
+
+\vspace{11pt}
+\textbf{Abstract.} A Boolean growth law makes one knot at each birth. The birth spends
+two available names and adds six fresh ones, and every knot allows a word on its eight
+places when the word has an odd number of ones or has all its letters alike. Growth reads
+only the table of missing words: which pairs may meet, and with what chance. We ask
+what of the history that table can see. Every nonempty missing table is the pattern of nonzero
+principal Pfaffians of one skew matrix, so it is an even delta-matroid. The table is at
+most a function of the history's labelled hank tree, where a \emph{hank} (a proposed word,
+not yet in the glossary, for the literature's block) is a largest set of spent names any
+two of which lie on one cycle of knots. This holds for every rule that passes
+the knot test on its own places, whether or not the rule depends only on counts and
+whether or not its places are ordered. So growth never reads which knots of a hank are linked, and
+never a hank's cyclic order. The law forgets a little more: its two constant
+exceptions, exchanged by reversing every letter, merge two hanks at some spent knots.
+Which pairs may meet is decided by propagating forced bits on the hank tree. Counting
+full allowed states instead of words does see the links, but growth never counts them.
+
+\sub{The question behind the note}
+The program asks whether a law can grow space by reading its own meetings (its goal
+\emph{space from a law}). Under the eight-name law the next birth depends on the present
+only through the missing table: whether two names may meet, how many partners each has,
+and the table that results. The question therefore has a precise form. Which features
+of the history are functions of the missing table? Several studies answered parts of it.
+This note puts them together with full proofs, and shows that an earlier record already
+closes a gap a later one left open. Capitalised labels name the program's study records;
+the last page says what each holds.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Feature of the history & What growth can read & Page \\
+\midrule
+Each knot's available names & At most these & \pageref{p:law} \\
+Which knots share a hank; each knot's count there & At most these; the law, at most & \pageref{p:hanks}--\pageref{p:complement} \\
+& \quad the parity of each count & \\
+Which knots of a hank are linked; a hank's ring & \textbf{Nothing}, under any knot rule & \pageref{p:ring} \\
+Whether a pair may meet & Decided by propagation & \pageref{p:menu} \\
+Counts of full allowed states & Never read; they do see links & \pageref{p:counts} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vfill
+\hrule\smallskip
+{\small\sffamily\color{muted}
+\textbf{Authorship and review.} John Cullen framed the research question and directed the
+program. AI systems carried out the proof work, computation and internal review in the
+cited studies. Claude Code (Anthropic) drafted this synthesis, wrote out its proofs, most
+of them from the earlier records credited at each statement, and wrote the replay. An
+independent AI referee within the project upheld every statement. External replication,
+human expert review and formal verification remain open.\par
+Source and replay: \code{research/LAW-NOTE-20261218-001} in the program's workspace (not yet public).\par}
+
+\newpage
+\heading{01\quad THE LAW}{Local tables}\label{p:law}
+A \emph{name} identifies a binary distinction, and a \emph{word} gives a letter, 0 or 1,
+to each available name. The seed is one knot on names $1,\ldots,8$ that allows a word
+when its number of ones is odd or its letters are all alike: as a set of allowed counts,
+$W_0=\{0,1,3,5,7,8\}$. Birth $k$ chooses two available names $i,j$, makes the fresh names
+$6k+3,\ldots,6k+8$ and places a new knot with the same rule on $i$, $j$ and the six fresh
+names. The \emph{allowed} words are those that extend to an assignment of the spent names
+satisfying every knot. The \emph{missing table} $H$ is the rest. Two available names
+\emph{may meet} when two missing words differ exactly at those two names. The
+\emph{menu} is the set of pairs that may meet. The engine is \source{COMBINE-AGAIN-20261215-001/words.py}{\code{words.py}}.
+
+\claim{Lemma 0 (filling).} Take a connected system of knots in which each spent name lies in
+two different knots, and suppose every knot's rule has \emph{K2}: any assignment of all
+its places but one extends to an allowed row. Then any assignment of all available names
+but one, the free name, extends to the whole system. In particular no two missing words differ in one letter.
+
+\emph{Proof.} Root a spanning tree of the knots at the knot of the free name and fix the
+spent names outside the tree. From the leaves inward, each knot chooses the spent name
+to its parent by K2. The root uses the free name.\qedsym
+
+\claim{Lemma 1 (meeting).} A pair may meet exactly when the birth on it leaves a nonempty table.
+
+\emph{Proof.} A new word with $w$ ones among the fresh six is missing exactly when every
+assignment $(a,b)$ of the spent pair with $w+a+b\in W_0$ is missing at the remaining
+letters $z$. For $1\le w\le5$ these are the two assignments with $a\X b=1\X w$. For
+$w\in\{0,6\}$ there are three, two of which differ in one letter, so by Lemma 0 they are
+never all missing. So the next table is nonempty exactly when $(z,00),(z,11)$ or
+$(z,01),(z,10)$ are both missing for some $z$.\qedsym
+
+\sub{The knot multigraph and its hanks}
+Each spent name lies in exactly two knots, the one that made it and the one that spent
+it. The \emph{knot multigraph} has the knots as members and one link per spent name.
+A \emph{hank} (a proposed word, not yet in the glossary) is a largest set of spent names
+any two of which lie on one cycle of knots; a spent name on no cycle is a hank alone. It is
+the literature's block, or biconnected component. Every link lies in one hank, and a knot
+lies in a hank when it holds one of the hank's spent names. The knots and hanks, joined
+when the knot lies in the hank, form a tree, the \emph{incidence tree}. For an incidence
+$(v,B)$ write $m_{vB}$ for the number of $v$'s places whose links lie in $B$, and
+$D(v,B)$ for the component that $B$ leads into when $v$ is removed. For a word $x$ write $x_v$ for its letters at $v$'s available names, $|\cdot|$
+for a number of ones modulo two, and $\mu_v$ for the row with a one at each available name
+of $v$ and $m_{vB}\bmod 2$ at each incidence of $v$.
+
+\claim{Lemma 2 (one exception).} In a connected system, let every knot $v$ allow every row
+of one parity $t_v$, together with a set $X_v$ of exceptions of the other parity. Put
+$q_v=t_v+|x_v|$. If $\sum_vq_v=0$ the word $x$ is allowed. If $\sum_vq_v=1$, it is allowed
+exactly when some knot $v$ has an exception $e\in X_v$ that agrees with $x$ at $v$'s
+available names and satisfies, for every hank $B\ni v$,
+\[
+ |e_{vB}| = \textstyle\sum_{w\in D(v,B)} q_w ,
+\]
+where $e_{vB}$ is $e$ on $v$'s places in $B$.
+
+\emph{Proof.} Summing the parities of all rows counts each spent name twice. So in any
+satisfying assignment the exceptional knots number $\sum_vq_v$ modulo two. If every knot
+takes a row of its own parity, the spent names need parity $q_v$ at each knot $v$. On a
+connected multigraph this is solvable exactly when the targets sum to zero: fix the links
+outside a spanning tree and solve from the leaves. This proves the first case. For
+sufficiency in the second, let $v$ take $e$. Each component $D(v,B)$ meets $v$ only
+through the links of $B$, now fixed, and its knots can all take rows of their own parity
+exactly when the displayed condition holds. For necessity, take the set $S$ of
+exceptional knots of a satisfying assignment, of odd size. Take a spanning tree, the least
+subtree containing $S$, and a knot $v\in S$ at an end of it. The rest of that subtree
+stays connected without $v$, so $S\setminus\{v\}$ lies in one component and has even size
+there. Sum the parity equations inside each component $D(v,B)$. Its internal spent names
+cancel and an even number of exceptions does not change the total, which gives the
+condition for the row $e$ of $v$, an exception.\qedsym
+
+\claim{Theorem 1 (local tables).} Under the law, $x\in H$ exactly when there are bits
+$y_{vB}$, one per incidence, such that at each knot $v$ the row $(x_v,y_v)$ is even and
+is neither the zero row nor $\mu_v$, and at each hank $\sum_{v\in B}y_{vB}=|B|-1$ (the
+\emph{hank table}), where $|B|$ is its number of knots. The bits are then unique, $y_{vB}=\sum_{w\in D(v,B)}q_w$.
+
+\emph{Proof.} Here $t_v=1$ and the exceptions are the two constant rows. By Lemma 2,
+$x$ is missing exactly when $\sum q=1$ and no knot $v$ and letter $b$ have $x_v$ constant
+$b$ and $\sum_{D(v,B)}q=b\,m_{vB}$ for all $B\ni v$. Define $y$ by the displayed sums.
+The components $D(v,B)$, $B\ni v$, partition the other knots, so on $\sum q=1$ the row
+$(x_v,y_v)$ has parity $|x_v|+1+q_v=0$. Removing $B$ from the incidence tree splits the
+knots into one part for each $v\in B$, and $D(v,B)$ is everything outside $v$'s part, so
+$\sum_{v\in B}y_{vB}=|B|-1$. The tests of Lemma 2 at $v$ read $(x_v,y_v)=0$ for $b=0$
+and $(x_v,y_v)=\mu_v$ for $b=1$. Conversely, the equations have one more member than
+unknowns on the incidence tree, are solved uniquely from its leaves, and their sum forces
+$\sum q=1$, since the incidences number the knots plus the hanks minus one.\qedsym
+
+Lemma 0 is the first step of the ``Necessity'' of
+\source{ODD-EXCEPTIONS-20261211-001/messages/proof.md}{ODD-EXCEPTIONS}, and Lemma 2 in this
+generality is its section ``Parity with arbitrary exceptions'', both reviewed in its
+\source{ODD-EXCEPTIONS-20261211-001/audit/review.md}{audit}. Theorem 1 is the first section of
+\source{BEYOND-EIGHT-20261215-001/reduction/proof.md}{BEYOND-EIGHT's reduction}, which uses
+Lemma 2 with constant exceptions, re-derived by the
+\source{MENU-TREE-20261218-001/referee-R1/report.md}{referee of MENU-TREE}. Nothing else
+from that reduction is used here: neither its removal of fixed bits nor its merged
+parity sites or unbounded places. Theorems 2, 3 and 5 and Proposition 1 rest on Lemma 2
+and Theorem 1. Theorem 4 does not: it needs only Lemma 0.
+
+\textbf{Computed (replay).} In all 55,555 histories through six births, one for each
+sequence of issuing knots, the local tables have exactly as many solutions as the law
+has missing words. They agree word for word on the seed and the four states at 12 and 16 names.
+
+\newpage
+\heading{02\quad FREE FERMIONS}{Every table is one amplitude's pattern}
+\claim{Theorem 2.} For every state with a nonempty table there are a rational skew matrix
+$A$ indexed by the available names and a missing word $w_0$ such that, for every word $w$,
+\[
+ w\in H \iff \Pf\bigl(A[\,w\X w_0\,]\bigr)\ne0 .
+\]
+Here $w\X w_0$ is the set of names where $w$ and $w_0$ differ, $A[S]$ is a principal
+submatrix, the empty Pfaffian is one and a Pfaffian of odd size is zero.
+
+The principal Pfaffians of one skew matrix are the amplitudes of a fermionic Gaussian
+state (the literature's free-fermion state; Bravyi, 2005), equivalently Valiant's
+matchgate signatures (2002; for the exact equivalence, Cai and Gorenstein, 2014). So each missing table is the pattern of nonzero amplitudes
+of one such state, read from one missing word.
+
+\claim{Corollary 1 (exchange).} Every missing table is an even delta-matroid. If two
+missing words differ at a name $i$, there is a second name $j$ where they differ such
+that the first word with both letters changed is missing. The nonsingular principal
+submatrices of a skew matrix form a delta-matroid (Bouchet, 1988), $\det A[S]=\Pf(A[S])^2$,
+and changing every word by $w_0$ keeps the property.
+
+\emph{Proof of Theorem 2.} \emph{Twist.} Fix $w_0\in H$ and its bits $y^0$ (Theorem 1).
+For each local table $\tau$ let $r_\tau$ be the row it receives from $(w_0,y^0)$, and
+replace $\tau$ by $\tau'=\{r\X r_\tau: r\in\tau\}$, read as sets of places. Each table
+lies in one parity class, so $\tau'$ holds even sets and the empty set. A hank table
+becomes every even set. A knot table becomes every even set except $r_\tau$ and
+$r_\tau\X\mu_v$, both nonempty. A pair $(w,y)$ satisfies the tables exactly when
+$(w\X w_0,y\X y^0)$ satisfies the twisted ones, since both copies of a bit change alike.
+
+\emph{Matrices.} For every even set use the skew matrix with every entry above the
+diagonal equal to one. Its principal submatrices have the same form, and expanding along
+the first row gives $\Pf=\sum_{j=2}^{2k}(-1)^j=1$. For a knot table use Lemma~3.
+
+\emph{Gluing.} Let $M$ be skew on two groups of places $G_1\ni u$ and $G_2\ni u'$, with no
+entry between the groups. Add one at $(u,u')$ and $-1$ at $(u',u)$ and take the Schur
+complement on $J=\{u,u'\}$, whose Pfaffian is one. For $S$ inside the other places, with
+$S_i=S\cap G_i$, the Pfaffian of a Schur complement and the expansion in the single
+entry give, up to signs,
+\[
+ \Pf A'[S]=\pm\Pf M[S_1\cup u]\,\Pf M[S_2\cup u']\ \pm\ \Pf M[S_1]\,\Pf M[S_2].
+\]
+The first term needs $|S_1|$ odd and the second needs it even, so at most one is ever
+nonzero and nothing cancels. The support of $A'$ is the two supports joined by equality
+of the two copies, with the copies forgotten. Glue the incidences one at a time, the knot
+copy of each bit to its hank copy. Each step joins two groups not yet joined, because the
+incidences form a tree. On a cycle the last step would put both copies in one group, both
+terms would have the same parity and could cancel; this is exactly where the tree is used.
+The final support is $\{w\X w_0: w\in H\}$ by Theorem 1.\qedsym
+
+\claim{Lemma 3 (node lemma).} For any $p$ and any set $Z$ of at most two nonempty even
+subsets of $\{1,\ldots,p\}$, the even sets not in $Z$ are exactly the supports of the
+principal Pfaffians of some rational skew $p\times p$ matrix.
+
+\emph{Proof} (the referee's argument, from \source{SHARING-LINKS-20261217-001/referee-R1/report.md}{SHARING-LINKS}, fix 5).
+Write $F$ for the even sets not in $Z$. If $Z=\varnothing$, use the matrix of ones above.
+For a skew $A$ with $A[X]$ nonsingular, the principal pivot transform $A*X$ is skew with
+nonzero Pfaffians exactly on $\{S\X X\}$ (Tucker). So it suffices to represent
+$F\X X$ for one $X\in F$, and to pivot back on $X$, which is allowed since $\varnothing\in F$.
+If $Z=\{z_1\}$, take $\{i,j\}\subseteq z_1$ and $X=z_1\setminus\{i,j\}$; then $F\X X$ is
+every even set except $\{i,j\}$, and $V$ is the linear space of skew matrices with
+$a_{ij}=0$. If $Z=\{z_1,z_2\}$, let $D=z_1\X z_2$. Take $i,j\in D$ when $|D|\ge4$, and
+$i\in D$, $j\notin D$ when $|D|=2$. Put $X=z_1\X\{i,j\}$, which lies in $F$. Then $F\X X$
+is every even set except $\{i,j\}$ and $z'=D\X\{i,j\}$, which is nonempty, differs from
+$\{i,j\}$ and does not hold both $i$ and $j$. Let $V$ be the skew matrices with $a_{ij}=0$
+and $\Pf A[z']=0$. The second equation does not involve $a_{ij}$. It is a single entry when
+$|z'|=2$, and otherwise the generic Pfaffian, an irreducible polynomial, so $V$ is
+irreducible. It is linear in each entry $a_{kl}$ of $z'$, with coefficient $\pm\Pf A[z'\setminus\{k,l\}]$,
+so solving for one entry parametrizes $V$ rationally and its rational points are dense.
+For every other nonempty even $S$ choose a perfect matching of $S$ as follows (with one
+excluded set only the last condition applies). If
+$z'\subsetneq S$ and $\{i,j\}\subseteq S$, name them so that $j\notin z'$ and pair $j$ with a
+member of $z'$ other than $i$. If $z'\subsetneq S$ otherwise, pair a member of $z'$ with a
+member of $S\setminus z'$. If $z'\not\subseteq S$, pair $i$ with a name other than $j$ when
+both lie in $S$. Match the rest in any way; no pair is $\{i,j\}$. The $0/{\pm}1$ matrix of
+this matching has $a_{ij}=0$, and $\Pf A[z']=0$ since some member of $z'$ is matched outside
+$z'$ or not at all, so it lies in $V$, with $\Pf A[S]=\pm1$. Each such Pfaffian is
+therefore a polynomial that does not vanish on all of $V$, and some rational matrix in $V$
+avoids the zeros of all of them at once. Pivot back.\qedsym
+
+The law needs Lemma 3 only up to eight places, since each hank a knot meets uses at
+least one of its eight places. \textbf{Computed (replay).} Matrices with the exact
+support for all 67 kinds of table on at most eight places with one or two excluded sets;
+the glued matrix has the missing table as its pattern on every word in all 23 states
+through three births, by exact rationals at up to 16 names and modulo $2^{61}-1$ at 20; and
+exchange holds for all 3,686,400 ordered pairs of the 1,920 missing words after one birth.
+\source{SHARING-LINKS-20261217-001/freefermion.md}{SHARING-LINKS} and its referee also
+checked every word at 24 names and sampled words of an 80-birth history over two primes
+(not replayed here).
+
+\textbf{What it adds.} Gluing Pfaffian tensors on a tree is standard, since fermionic
+Gaussian states are closed under contraction; the October matchgate studies of the record
+used the same mechanism for counting. What is new is that these tables, made by a
+``for all'' at each birth and not by a contraction, fall in the class, because Theorem 1
+turns them into even local tables on a tree. Being representable is more than being an
+even delta-matroid. The bases of the Fano matroid (the literature's) form an even
+delta-matroid on seven elements that no rational skew matrix represents: twisting by a base
+$B$ forces the form $\bigl[\begin{smallmatrix}0&C\\-C^{T}&0\end{smallmatrix}\bigr]$, since no pair
+inside or outside $B$ is feasible, and then $\Pf A[X\cup Y]=\pm\det C[X,Y]$, so $[I\mid C]$
+would represent the Fano matroid over the rationals (Bouchet's correspondence). The matrix
+is supplied by the construction.
+Nothing in the law reads it.
+
+\newpage
+\heading{03\quad LABELLED HANKS}{What a knot rule can read}\label{p:hanks}
+The \emph{labelled hank tree} of a state is its incidence tree together with a label
+on every place of every knot: the available name it holds, or the hank that holds its
+link. Two states have the same labelled hank tree when they have the same knots, the
+same hanks as sets of knots and the same label at every place. For rules fixed by
+counts the place labels reduce to each knot's available names and the counts $m_{vB}$;
+for the law itself only $m_{vB}\bmod 2$ enters (Theorem 1).
+
+\claim{Theorem 3 (rules of one parity).} In a connected system whose every rule allows all
+rows of one parity, with exceptions of the other parity, the missing table is a function
+of the labelled hank tree.
+
+\emph{Proof.} The test of Lemma 2 at a knot $v$ uses $v$'s rule, its letters, its places
+in each hank $B\ni v$ and the sums of $q$ over the components $D(v,B)$. These are read
+from the incidence tree and the charges from the available names.\qedsym
+
+Since Lemma 2 is in ODD-EXCEPTIONS, so is Theorem 3; the advisor of
+\source{KEEP-LINKS-20261218-001/advisor_stop_answer.md}{KEEP-LINKS} sketched it again (section A).
+It covers the 46 of the 88 knot rules on eight places that are fixed by counts and whose
+missing counts share one parity: 31 allow every odd count and 15 every even count.
+KEEP-LINKS left the other 42 as scanned only. The parity hypothesis is not needed. The two tests that certify a missing word in
+\source{ODD-EXCEPTIONS-20261211-001/messages/proof.md}{ODD-EXCEPTIONS} (reviewed in its
+\source{ODD-EXCEPTIONS-20261211-001/audit/review.md}{audit}) hold for every rule with K2,
+and every rule that passes the knot test on its own places has K2.
+
+\claim{Theorem 4 (every knot rule).} In a connected system where each spent name lies in two
+different knots and every rule has K2, a word $x$ is missing exactly when there are bits
+$y_{vB}$, one per incidence, such that
+(a) at each knot $v$ no allowed row agrees with $x$ at $v$'s available names and has
+parity $y_{vB}$ on $v$'s places in $B$ for every $B\ni v$, and
+(b) at each hank $\sum_{v\in B}y_{vB}=|B|-1$.
+So the missing table is a function of the labelled hank tree.
+
+\emph{Proof} (ODD-EXCEPTIONS, ``The two tests''). Let $x$ be missing and fix $(v,B)$, with
+$I$ the places of $v$ in $B$. Let $\mathcal D$ be the assignments of $I$ that extend into
+$D(v,B)$. Fix any assignments of the other components of the multigraph without $v$; they
+exist by Lemma 0, since their links to $v$ are free. Let $\mathcal A$ be the assignments
+of $I$ then allowed at $v$. Both sets meet every pair of assignments of $I$ that differ
+in one place, $\mathcal D$ by Lemma 0 and $\mathcal A$ by K2 at $v$. They are disjoint,
+since a common member would complete $x$. Two disjoint sets that meet every such pair are
+the two parity classes. Let $y_{vB}$ be the parity of $\mathcal D$; it depends only on
+$D(v,B)$, and $\mathcal A$ is the other class whatever was fixed elsewhere. The components
+are disjoint, so every row at $v$ with parity $y_{vB}$ on each group extends into all of
+them at once, and none can be allowed at $v$: this is (a). For (b), fix assignments of
+the components of each $v\in B$ that do not lead into $B$. These are disjoint for
+different $v$, and at each $v$ the places in $B$ are then allowed exactly with parity
+$1+y_{vB}$. The links of $B$ can meet these targets exactly when $\sum_{v\in B}(1+y_{vB})=0$,
+and a solution would complete $x$. So the sum is one, which is (b). Conversely, suppose bits satisfy (a) and (b) and an
+assignment allowed $x$. By (a) each knot has an incidence where the assignment's parity
+differs from $y$. In each hank the assignment's parities sum to zero, so by (b) the
+agreements there are odd in number, at least one. That needs as many incidences as knots
+plus hanks, one more than the incidence tree has.\qedsym
+
+A rule with K2, no two missing rows one letter apart, is what the literature calls a
+co-independent delta-matroid (Feder, 2001; Kazda, Kolmogorov and Rol\'{\i}nek, 2019), and
+problems in which each name lies in two such constraints are tractable (Feder). Theorem 4
+adds the form of the certificate: it reads only the labelled hank tree.
+
+\claim{Corollary 2 (what growth reads).} Under the law, and under the same growth with any
+knot rule in place of $W_0$, two histories with the same labelled hank tree have the same
+menu, the same chance for every named pair and for every pair of issuing knots and, after
+the same further births, the same tables.
+
+\emph{Proof.} In \code{words.py} the menu, the chance of a named pair, $(1/a+1/b)/n$ with
+$a,b$ the partners of the two names and $n$ the names with a partner, and the next table
+are functions of the missing table (\code{menu}, \code{pay}, \code{step}). The chance summed
+over the names of two issuing knots also reads which knot issued each name, and that is
+one of the labels.\qedsym
+
+\textbf{Exact scope.} Theorem 4 needs a connected multigraph, each spent name in two
+different knots, and K2 at every knot. It holds at any number of places and for rules
+not fixed by counts. For rules on ordered places it says that the order reaches the table
+only through which places of a knot lie in which hank. It gives an upper bound only: the law reads
+less (page~\pageref{p:complement}). It does not cover rules without K2, which are not knots.
+Comparisons up to a renaming of knots, as in
+\source{JUNCTION-ORDER-20261217-001/decision.md}{JUNCTION-ORDER}, must leave out the chance
+summed over issuing knots, which reads their labels. It says nothing about counts of full
+states (page~\pageref{p:counts}).
+
+\textbf{Against the data.} \source{KEEP-LINKS-20261218-001/scan.md}{KEEP-LINKS} scanned all
+88 knot rules on the law's own histories. None separated histories that share a labelled
+hank tree, while 387 of the 412 growing rules that are not knots separated wirings the
+law merges (through 24 names, up to renaming). Its first referee found no separation among thousands of random pairs with
+equal labelled hanks. Theorem 4 predicts all of this. \textbf{Computed (replay).} Through
+five births, 544 groups of histories (2,079 histories, each with its own links) share a
+labelled hank tree name for name. Under each of the 88 knot rules every group has a
+single table. On 3,665 random systems of two to four knots carrying random K2 rules on
+three to five places, not fixed by counts, the two tests decide the table. In 2,184 of
+them, re-pairing the links inside hanks while keeping every place's hank leaves the
+table unchanged. With rules that may fail K2, 335 of 1,645 such re-pairings change it.
+
+\sub{The ring of a hank}\label{p:ring}
+JUNCTION-ORDER's referee proved that a hank of $k$ knots made by the law holds $2(k-1)$
+links, two of them joining its two earliest knots. A hank of four therefore links at most
+five of its six pairs of knots, and its knots are linked in exactly one cyclic order (the
+literature's Hamiltonian cycle), its \emph{ring}. The labelled hank tree records how many places
+each knot has in the hank, not which knots its links reach. The histories
+$(1,2),(3,4),(9,15)$ and $(1,2),(3,9),(4,15)$ at 20 names share a labelled hank tree and
+therefore have one table, name for name. The first hank is a ring and the second a ring
+with a chord (the literature's word for one more link, between two knots that are not next
+to each other on the ring), and their rings fall on different pairings of the four knots
+(replay).
+JUNCTION-ORDER found the same between two sampled histories under a renaming. Theorem 4
+says that no knot rule does better: under any of them the table cannot give the ring.
+
+\vspace{8pt}
+\heading{03\quad LABELLED HANKS, CONTINUED}{What the law forgets beyond the hanks}\label{p:complement}
+The law's table can be coarser than its labelled hank tree. KEEP-LINKS's first referee
+found the mechanism, and the following statement makes it exact at spent knots.
+
+\claim{Proposition 1 (two odd hanks).} Let $v$ be a knot of the law with no available name,
+and let exactly two of its hanks, $B_1$ and $B_2$, hold an odd number of its places. Then
+$v$'s local table reads $y_{vB_1}$ and $y_{vB_2}$ only through their sum: it requires
+$y_{vB}=1$ for some other hank $B\ni v$, and is empty if there is none. A rule that keeps
+only one of the two constant exceptions reads more than their sum.
+
+\emph{Proof.} The rows are even, and $\mu_v$ has ones exactly at $B_1$ and $B_2$. If every
+other bit is zero, evenness forces $y_{vB_1}=y_{vB_2}$ and the row is $0$ or $\mu_v$, both
+excluded. Otherwise it is neither. With the all-zero exception alone (the rule $\{0,1,3,5,7\}$),
+Lemma 2 excludes only the zero row: when every other bit is zero the table allows
+$y_{vB_1}=y_{vB_2}=1$ and not $0$, two rows with the same sum. The all-ones exception
+alone ($\{1,3,5,7,8\}$) allows $0$ and not $1$.\qedsym
+
+The two constant words are exchanged by reversing every letter. At such a knot their two
+excluded rows cover both values of the pair of odd bits, and their union forgets which
+hank held which branch. The replay checks the proposition on all 9 kinds of spent knot
+with exactly two odd hanks.
+
+\textbf{Example (computed; KEEP-LINKS's first referee).} History $A$ spends $(1,2),(3,4),(5,6),(7,9),(8,15)$
+and $B$ spends $(1,2),(3,4),(5,6),(7,15),(8,9)$. In $A$ knot 4 joins knot 1 and knot 5 joins
+knot 2; in $B$ the reverse. In both the seed is spent, with 3, 3 and 2 of its
+places in its hanks. Every other knot lies in a single hank, with the same available
+names and the same count there in both histories, so its bit is $1+q_v$ whatever the
+wiring. By Proposition 1 the seed reads only its even hank's bit, which is $q$ of knot 3
+in both. So the two tables are equal: one diagram, 51,894,000 missing words.
+Among the 88 knot rules exactly six, the parity rules changed at one end of the counts
+only (the law is the odd rule changed at both ends),
+$\{0,1,3,5,7\}$, $\{1,3,5,7,8\}$, $\{0,2,4,6,7\}$, $\{0,2,4,6,7,8\}$, $\{1,2,4,6,8\}$ and
+$\{0,1,2,4,6,8\}$, give $A$ and $B$ different tables. The first two have 89,602,656
+missing words in each history and the other four 13,893,386. After one more birth on
+$(10,11)$ in $A$, under $\{0,2,4,6,7\}$ and $\{1,2,4,6,8\}$ the pair $(12,27)$, from knot 1
+and the knot 4 linked to it, may meet, while $(12,33)$, from knot 1 and the unlinked knot
+5, may not. Under the law both may meet, and exchanging the names of knots 4 and 5 leaves
+the table unchanged. The labelled hank trees of $A$ and $B$ differ, so none of this
+conflicts with Theorem 4.
+
+\textbf{Their own growth does not use it.} Grow each rule from its own seed under the weighting
+of KEEP-LINKS: a name uniformly among those that may meet some name, then a partner
+uniformly among its partners. Take 16 samples of 100 births per rule.
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Over the 16 samples & The law & $\{0,1,3,5,7\}$ & $\{0,2,4,6,7\}$ \\
+\midrule
+Knots with every name spent, at 100 births & 98 & 2 & 0 \\
+Samples whose menu ends complete${}^{*}$ & 0 & 14 & 10 \\
+Births on two names of one knot & 278 & 75 & 90 \\
+\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize ${}^{*}$Every two names that may meet some name may meet each other.}
+\end{center}
+Complement partners grow identically, and $\{0,2,4,6,7\}$ grows as $\{0,2,4,6,7,8\}$
+(KEEP-LINKS's second referee, proved there). So in these samples, under that weighting,
+the rules that keep more seldom make the spent knots where they keep it, their menus end
+almost complete, and in their own growth they read less than the law does.
+
+\vspace{8pt}
+\heading{04\quad THE MENU}{Propagation on the hank tree}\label{p:menu}
+\claim{Theorem 5.} A pair may meet exactly when, in the state the birth on it would make,
+no knot's local table is empty and propagation of forced bits through the knot and hank
+tables reaches no contradiction.
+
+Here a knot's table is read on its incidence bits alone, its letters forgotten. A table
+\emph{forces} a bit when all its rows that agree with the bits already forced share one
+value there. A hank's parity forces its last free bit. A table with no agreeing row is a
+contradiction. With $l$ available names and $d$ hanks the knot tables are as follows.
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Knot & Table on its incidence bits & Effect \\
+\midrule
+$l\ge3$ & every row & passes nothing \\
+$l=2$, one hank & every row but $0$ & forces its bit to 1 \\
+$l=2$, all hanks even, $d\ge2$ & every row but $0$ & turns a received 0 into a 1 \\
+$l=1$, one hank; $l=0$, one hank & none & empty \\
+$l=1$, an odd and an even hank & $01$, $11$ (odd hank first) & forces the even hank's bit to 1 \\
+$l=0$, two odd hanks & none & empty \\
+$l=0$, two even hanks & $11$ & forces both bits to 1 \\
+$l=0$, three hanks, two odd & the two rows with the even bit 1 & forces the even hank's bit to 1 \\
+$l=0$, three even hanks & $011$, $101$, $110$ & nothing alone; a received 0 forces two 1s \\
+\bottomrule
+\end{tabular}
+\end{center}
+Every knot with four or more places, $l+d\ge4$, allows at least six rows of its full table
+and forces nothing on its own. Like the last row, such knots can pass a received bit on and
+can be where a contradiction lies: two received 0s at a spent knot with three even hanks
+leave no row.
+
+\emph{Proof.} By Lemma 1 and Theorem 1 applied to the state the birth would make, the pair
+may meet exactly when that state's local tables have a common solution. Each letter lies
+in one knot table, so forgetting the letters keeps solvability. Each incidence bit lies in
+exactly one knot table and one hank table. Joined by their shared bits these tables form
+the incidence tree: adjacent tables share exactly one bit, and no other two share any (the
+literature's Berge-acyclic system). In such a system generalised arc consistency implies a
+solution. Call a value of a bit supported when each of its two tables has a row using it
+whose other bits keep supported values. Choose a supported row at one table and move
+outward. Each new table meets the rows already chosen in a single bit, whose value has a
+supported row there. With two values per bit, generalised arc consistency is the
+propagation above, and it fails exactly when some table loses all its rows. The cases in
+the list are enumerated in the replay.\qedsym
+
+The literature has the tree theorem for binary constraints (Freuder, 1982) and consistency
+of acyclic schemes from pairwise consistency (Beeri, Fagin, Maier and Yannakakis, 1983).
+Arc consistency alone does not decide every acyclic system in the looser sense; here
+adjacent tables share one bit, so it is pairwise consistency (MENU-TREE's referee).
+
+\textbf{Computed (replay).} Through six births there are 55,555 histories and 1,492,433
+candidate pairs, one for each pair of knots; 1,353,280 may meet. Propagation agrees with
+the law on every pair, and every pair that may not meet already has an empty knot table.
+Forcing is needed later. In the 13-birth history $(1,2)$, $(3,4)$, $(5,6)$, $(7,8)$,
+$(21,27)$, $(9,10)$, $(11,39)$, $(12,45)$, $(13,51)$, $(14,57)$, $(15,16)$, $(17,69)$,
+$(18,75)$ the pair $(19,81)$ may not meet. No knot table is empty, and a rule that checks only hanks
+whose bits are all forced by single knots calls the pair legal. Propagation finds the
+contradiction at the seed in its third round: the seed is spent in three even hanks and
+receives a forced 0 from each of two hanks of two knots. MENU-TREE's referee found the
+same knot step on a run of the law's own draw (not replayed here).
+
+\textbf{Prior work.} \source{ODD-EXCEPTIONS-20261211-001/messages/proof.md}{ODD-EXCEPTIONS}
+already decides any proposed birth, and the whole menu, in polynomial time by messages on
+the same tree. \source{MENU-TREE-20261218-001/menu.md}{MENU-TREE} adds the form: a
+propagation, linear in the size of the tree, with its empty and forcing cases.
+
+\newpage
+\heading{05\quad FULL STATES}{A count the law never makes}\label{p:counts}
+Count each full allowed state once: an assignment of the available and the spent names
+that satisfies every knot. Let $Z$ be their number. For two available names, let
+$C(x,y)$ be the number of full states in which they agree minus the number in which they
+differ. This weighting is the reader's, not the law's: growth never reads it.
+\source{JUNCTION-ORDER-20261217-001/decision.md}{JUNCTION-ORDER}'s advisor predicted these
+numbers for the seven 20-name histories that have a hank of four knots, and the first
+step of LINK-COUNT (a record not yet public) computed them. Its predictions 1 to 5 held
+exactly, and the replay recomputes them. The hanks are of three kinds: a ring with two
+adjacent doubled links, a ring and chord with the doubled link on the ring, and a ring
+whose chord is doubled.
+\begin{center}
+\small
+\begin{tabular}{@{}lrlll@{}}
+\toprule
+Hank of four & $Z$ & $C$, linked knots & Unlinked & Pairing sums \\
+\midrule
+Ring, 3 histories & 4,464,786 & 2,146, 2,146, 1,074, 1,074 & 66, 82 & 148; 3,220; 3,220 \\
+Ring and chord, 3 & 4,463,762 & 2,146, 1,122, 1,106, 1,090, 1,074 & 50 & 1,172; 2,196; 3,220 \\
+Doubled chord, 1 & 4,463,778 & 2,178, 1,106 four times & 34 & 2,212 three times \\
+\bottomrule
+\end{tabular}
+\end{center}
+$C$ depends only on the knots that made the two names, since the rule is symmetric.
+Knots joined by one link have $C\ge1{,}074$, and by two links $C\ge2{,}146$. Knots with no
+link have $C\le82$. A pairing of the four knots keeps two pairs together. The sum of $C$
+over those two pairs is least at the ring's pairing in the first six histories, and the
+three sums tie when the chord is doubled. Counting each allowed word once instead, the two sampled histories of JUNCTION-ORDER,
+$(3,6),(2,12),(18,4)$ and $(4,2),(10,11),(1,16)$, give equal pair counts under both renamings
+that match their tables, which do not match their rings; their full-state counts differ
+under both.
+The sixth prediction, bounds at 24 and 28 names, was not run, and the advisor's closed
+formula for $C$ has not been checked; we state only the computed values.
+
+These counts read the links that the table forgets. They are the multiplicities of the
+relation the history built, and a law could read them only if its growth counted
+completions rather than words.
+
+\vspace{6pt}
+\heading{06\quad SPACE FROM A LAW}{An obstruction, and what would be needed}
+\textbf{The obstruction.} Take any law of this kind: each birth places a knot on two
+available names and some fresh ones, so that every spent name lies in two knots. Let its
+growth read only the missing table. If every knot's rule passes the knot test on its own
+places, Theorem 4 makes the table, and with it everything such growth can ever read, a
+function of the labelled hank tree. Such a law can at most tell which knots share a hank
+and how many places each has there; the eight-name law reads at most the parity of each
+count, and at some spent knots not even the hank. It can never tell which knots of a hank are linked, nor
+a cyclic order inside a hank, nor anything else that separates two wirings of a hank
+with the same labels. Ordering a knot's places does not help, and neither does a rule
+not fixed by counts: the order reaches the table only through which places lie in which
+hank. The law itself reads even less, and the rules that keep more of the hank tree
+grow so that they seldom use it, in the samples of page~\pageref{p:complement}. For laws of this kind, read
+through their missing table, the search for space meets an obstruction, not an open
+parameter.
+
+\textbf{What a law would need.} To read its own meetings inside a hank, a law must leave
+one of the three hypotheses. First, its next step could depend on something the missing
+table forgets. The counts of full states are one such thing: in the seven 20-name
+histories computed they separate linked from unlinked knots (page~\pageref{p:counts}).
+But under the law a birth on $(i,j)$ gives each full state $32+[x_i=x_j]$ completions, so
+in the ring history a linked pair outweighs an unlinked one by a factor of only about
+$1+7\times10^{-6}$ (replay), and a weighting of pairs by full-state counts would need an
+amplification set by hand to read the links. Second, a rule could lack K2, and such a rule
+is not a knot. Third, a spent name could be held by more than two knots: Lemma 0 and
+Theorem 4 both use two holders per spent name, the restriction studied by Feder (2001,
+``Fanout limitations on constraint systems'').
+We claim nothing about physics.
+
+\vspace{8pt}
+\heading{07\quad SCOPE AND SOURCES}{How to check the results}
+The folder holds the source and \code{replay.py}. It needs Python 3.10 or later and only
+the standard library. Run it without \code{-O}, since its checks are assertions.
+\begin{center}
+\code{python3 replay.py}\qquad about five minutes\qquad
+\code{python3 replay.py -{}-quick}\qquad under a minute
+\end{center}
+The quick run stops the censuses at five births and leaves out the growth samples. The
+engine is \code{words.py} with the knot rule as a parameter, as in KEEP-LINKS. With the
+law's rule every function is \code{words.py}'s own. Diagrams are reduced and ordered, so
+two tables are equal exactly when their roots are equal. Every number marked \emph{computed
+(replay)} is asserted by the script. Numbers credited to a record and marked ``not
+replayed'' are that record's.
+
+\sub{The records}
+{\small
+\begin{tabular}{@{}ll@{}}
+ODD-EXCEPTIONS-20261211-001 & a parity certificate for every missing word \\
+BEYOND-EIGHT-20261215-001 & the local tables \\
+SHARING-LINKS-20261217-001 & the free-fermion form \\
+KEEP-LINKS-20261218-001 & a scan of the 510 rules fixed by counts, and their growth \\
+JUNCTION-ORDER-20261217-001 & the ring of a hank \\
+MENU-TREE-20261218-001 & the menu by propagation \\
+LINK-COUNT-20261217-001 & the counts of full states \\
+COMBINE-AGAIN-20261215-001 & the law's engine \\
+\end{tabular}\par}
+
+\sub{Status of each statement}
+Every statement has a proof in the note, and the note's own referee upheld each one.
+\emph{Lemma 0, Lemma 2, Theorem 3, Theorem 4}: ODD-EXCEPTIONS (``Necessity'', ``Parity with
+arbitrary exceptions'', ``The two tests''), reviewed in its audit; Theorem 4 is read here as
+a statement about what the table depends on, and the KEEP-LINKS advisor sketched Theorem 3
+again. \emph{Lemma 1}: from \code{words.py}. \emph{Theorem 1}: BEYOND-EIGHT's first section,
+re-derived by MENU-TREE's referee. \emph{Theorem 2, Lemma 3, Corollary 1}: SHARING-LINKS,
+upheld by its referee, whose node lemma Lemma 3 is. \emph{Corollary 2, Proposition 1}: new
+here; the example and the growth samples are computed. \emph{Theorem 5}: MENU-TREE, upheld
+by its referee. \emph{Full states}: computed values only. The note states no conjecture.
+
+\sub{Evidence}
+\begin{itemize}[leftmargin=1.25em,itemsep=2pt]
+\item \source{BEYOND-EIGHT-20261215-001/reduction/proof.md}{The local tables} and
+\source{MENU-TREE-20261218-001/referee-R1/report.md}{their re-derivation}.
+\item \source{SHARING-LINKS-20261217-001/freefermion.md}{The free-fermion form} and
+\source{SHARING-LINKS-20261217-001/referee-R1/report.md}{its referee}.
+\item \source{KEEP-LINKS-20261218-001/scan.md}{The scan of rules},
+\source{KEEP-LINKS-20261218-001/referee-R1/report.md}{its first} and
+\source{KEEP-LINKS-20261218-001/referee-R2/report.md}{second referee}, and
+\source{KEEP-LINKS-20261218-001/advisor_stop_answer.md}{the advisor's sketch}.
+\item \source{ODD-EXCEPTIONS-20261211-001/messages/proof.md}{The two tests} and
+\source{ODD-EXCEPTIONS-20261211-001/audit/review.md}{their review}.
+\item \source{JUNCTION-ORDER-20261217-001/decision.md}{The ring of a hank} and
+\source{MENU-TREE-20261218-001/decision.md}{the menu}.
+\end{itemize}
+
+\sub{Open questions}
+How much coarser than its labelled hank tree is the law's table? Proposition 1 is one
+mechanism; KEEP-LINKS's first referee found separations with no spent knot, where a knot's
+count is pinned by its letters, and that mechanism has not been traced. And is there a law
+whose births place knots and whose growth reads full-state counts?
+
+\vfill
+{\small\sffamily\color{muted}
+\textbf{References.} A.~Bouchet, Representability of $\Delta$-matroids, Colloq.\ Math.\ Soc.\
+J\'anos Bolyai 52 (1988). S.~Bravyi, Lagrangian representation for fermionic linear optics,
+Quantum Inf.\ Comput.\ 5 (2005). L.~G.~Valiant, Quantum circuits that can be simulated
+classically in polynomial time, SIAM J.\ Comput.\ 31 (2002). E.~C.~Freuder, A sufficient
+condition for backtrack-free search, J.\ ACM 29 (1982). C.~Beeri, R.~Fagin, D.~Maier and
+M.~Yannakakis, On the desirability of acyclic database schemes, J.\ ACM 30 (1983).
+T.~Feder, Fanout limitations on constraint systems, Theoret.\ Comput.\ Sci.\ 255 (2001).
+A.~Kazda, V.~Kolmogorov and M.~Rol\'{\i}nek, Even delta-matroids and the complexity of planar
+Boolean CSPs, ACM Trans.\ Algorithms 15 (2019), Definition 61. J.-Y.~Cai and A.~Gorenstein,
+Matchgates revisited, Theory Comput.\ 10 (2014).
+A.~W.~Tucker, A combinatorial equivalence of matrices (1960), for the principal pivot.\par}
+\end{document}

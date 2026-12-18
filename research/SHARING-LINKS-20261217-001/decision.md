@@ -114,6 +114,12 @@ the free-fermion pattern survived, while the block-rank observation changed (ran
 the proof's all-ones matrix a ring), so that observation is about the scaffold; the plane criterion (A680) is taken from
 the literature. None is expected to be replaced by the law.
 
+## After the LAW-NOTE referee
+
+The referee report's example of an even delta-matroid that is not a Pfaffian pattern (Kazda, Kolmogorov and Rolínek's
+arity-6 example) is represented by a rational ±1 skew matrix; the bases of the Fano matroid are the right example (logged in
+`docs/CORRECTIONS.md`, Not a block). Theorem and corollary unchanged.
+
 ## Final report as sent
 
 Posted to John in the project thread, 2026-12-17 21:41 UTC:

@@ -54,6 +54,14 @@ merges two blocks at some spent knots).
 so the interim no-go was about that scaffold (A686). The law's wirings as a test bed (A685) were swapped for each rule's own
 growth in the growth branch: the one-sided rules' extra memory then goes unused. The six-payment sample is a seeded cut.
 
+## After the note draft
+
+The LAW-NOTE draft's author and referee found that ODD-EXCEPTIONS-20261211-001 had already proved, on 11 December, that every
+rule passing the knot test reads only the labelled blocks: all 88 knot rules, not 46 with the rest scanned, and rules not
+fixed by counts or with ordered places too; the one-parity theorem is its section "Parity with arbitrary exceptions". So the
+obstruction above holds for every knot rule, and the "ordered knots" direction (#4) can at most read which of a knot's
+places went into which block, never the ring. Logged in `docs/CORRECTIONS.md` (Not a block; Narrowing).
+
 ## Final report as sent
 
 Posted to John in the project thread, 2026-12-18 02:27 UTC:

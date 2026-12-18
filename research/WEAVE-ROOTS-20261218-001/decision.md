@@ -29,6 +29,12 @@ avoid BEYOND-EIGHT's lines 37 to 67 and that new shells at 3.748 grow exponentia
 **Corrections:** none new. **Goals:** checkpoint for G1 (obstruction learned). **Assumptions:** none new (A457 gains the
 rough-weave result). **Scaffolds:** as in the study note.
 
+## After SELVAGE-WALK
+
+The short-selvage drift coefficient is indistinguishable from zero (|a| < 0.015 at every weight measured), not "about
+0.005/L"; both are far below the 1/2 a recurrence test needs ([SELVAGE-WALK](../SELVAGE-WALK-20261218-001/finding.md);
+logged in `docs/CORRECTIONS.md`, Narrowing).
+
 ## Final report as sent
 
 Posted to John in the project thread, 2026-12-18 04:27 UTC (covering MENU-TREE-20261218-001 and WEAVE-ROOTS-20261218-001):

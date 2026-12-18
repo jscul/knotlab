@@ -63,3 +63,10 @@ Posted to John in the project thread, 2026-12-18 08:18 UTC:
 > **Goals:** checkpoint for G1 (obstruction learned).
 > **Assumptions:** none new.
 > **Scaffolds:** the cap of three holders and the menu (L1) were varied: a cap of four and the next-table legality (L2) give the same blindness. A finer hank reading leaves far fewer separating groups, but some remain.
+
+## Correction after the paper draft
+
+"Weighting by counts is within a few percent of uniform" (line 8 and the report above) holds for counts of joint states
+(within 33/32) but not for counts of missing words, which spread by up to about 1.6 at four births
+(`referee-R1/out/press.txt`); near uniformity at 100 births rests on a new, unrefereed lemma of
+OBSTRUCTION-PAPER-20261218-001, and no growth weighted by counts was run. Logged as a Narrowing in `docs/CORRECTIONS.md`.

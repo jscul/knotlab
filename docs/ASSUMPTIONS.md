@@ -753,6 +753,7 @@ evidence: results and their status come from the records each entry links.
 | [A695](#a695--hank-data-with-three-holders-the-coarse-and-the-fine-reading) | Hank data with three holders: the coarse and the fine reading | reading | Assumed |
 | [A696](#a696--let-two-names-meet-through-a-third-names-flip-three-name-flips) | Let two names meet through a third name's flip (three-name flips) | scaffold | Assumed |
 | [A697](#a697--read-the-shape-of-growth-by-the-slope-of-its-increments-and-by-its-ends) | Read the shape of growth by the slope of its increments and by its ends | scaffold | Assumed |
+| [A698](#a698--prepare-four-intact-receivers-by-a-supplied-schedule-in-two-orders-matched-by-birth-rank) | Prepare four intact receivers by a supplied schedule in two orders, matched by birth rank | scaffold | Assumed |
 
 ## Entries
 
@@ -11958,3 +11959,27 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** The referee found the calibration holds only to D = 4: Eden growth on Z^6 to Z^8 also reads flat at these sizes, so the reading excludes D ≤ 4 (D ≤ 5 over eight doublings), not more. Ball ratios, return probabilities or spectral readings might reach further at the same sizes.
 - **History.**
   - 2026-12-18 · Adopted for THREE-FLIP-20261218-001; its reach narrowed by the independent referee.
+
+### A698 · Prepare four intact receivers by a supplied schedule in two orders, matched by birth rank
+
+**Assumed** · 2026-12-16 · scaffold
+
+- **Statement.** From the original eight, prepare four intact issues U, P, Q, R by one supplied 80-payment schedule: the seed
+  doubled, four crosses, the odd tests, three pair conversions and the collection. It is registered in two orders that differ
+  only in when the two doubles of U's parent issue V are paid. Names are given by birth rank, with one common matching of slots.
+  Compare the two histories name for name under that matching.
+- **Why.** Frozen in the first test of FOUR-RECEIVERS-20261216-001, to ask whether the same receiving parents can issue four
+  groups with different joint possibilities.
+- **Rests on it.** [Collection](../research/FOUR-RECEIVERS-20261216-001/collection.md),
+  [readings](../research/FOUR-RECEIVERS-20261216-001/reading.md), [controls](../research/FOUR-RECEIVERS-20261216-001/controls.md),
+  and the turnover test built on the collected cut ([turnover](../research/FOUR-RECEIVERS-20261216-001/turnover.md),
+  [free draw](../research/FOUR-RECEIVERS-20261216-001/draw.md)).
+- **Challenge.** Match by lineage instead (done: the two histories are one table). Vary which pair V's doubles feed separately
+  from their place in the order (done, nine runs: the issue never odd with U follows the lineage). Draw the preparation under a
+  named weighting instead of supplying it (not run). Sampled histories are expected to replace the supplied schedule.
+- **History.**
+  - 2026-12-18 · FOUR-RECEIVERS-20261216-001 closed ([decision](../research/FOUR-RECEIVERS-20261216-001/decision.md)). Under
+    the birth-rank matching the two histories differ by the exchange of P and Q. Under the lineage matching they are one table,
+    since the 405 exchanged pairs of payments are independent and commute. The two registered orders have one chance under the
+    frozen weighting; other placements of V's doubles have 37/33 or 37/29 times it.
+  - 2026-12-16 · Adopted at the freeze.

@@ -767,6 +767,8 @@ evidence: results and their status come from the records each entry links.
 | [A709](#a709--count-matched-choices-and-separate-them-by-common-continuations) | Count matched choices and separate them by common continuations | scaffold | Assumed |
 | [A710](#a710--replace-each-carrier-by-specified-doubles-and-read-an-intact-six-internally) | Replace each carrier by specified doubles and read an intact six internally | scaffold | Assumed |
 | [A711](#a711--compare-word-exclusion-and-missing-words-on-three-references) | Compare word exclusion and missing words on three references | scaffold | Assumed |
+| [A712](#a712--watch-two-consecutive-draws-after-full-replacement) | Watch two consecutive draws after full replacement | scaffold | Assumed |
+| [A713](#a713--repeat-on-two-of-three-children-and-join-two-families) | Repeat on two of three children and join two families | scaffold | Assumed |
 
 ## Entries
 
@@ -12173,5 +12175,27 @@ evidence: results and their status come from the records each entry links.
 - **Why.** The two relations are complements. Counting lists also weights odd and mixed even signs differently from counting words.
 - **Rests on it.** NEEDED-CHOICES-20261219-001, the scale of the reported restriction.
 - **Challenge.** Use whole words instead of signs, keep the local factors, or merge and split the groups. These references are supplied measurements. The law need not compute any of them.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A712 · Watch two consecutive draws after full replacement
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Record whether both payers of the second birth were born in the first. Start from the matched histories with complete parts and retain every eligible first name and partner.
+- **Why.** The observation needs no old name and no chosen next proposal.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, the particular two-draw comparison.
+- **Challenge.** Observe only the first draw, or retain just the partition under further growth. Change the earlier matching while keeping the initial draw law and every part size fixed.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A713 · Repeat on two of three children and join two families
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Keep two original groups in reserve. Apply the same matched operation to the first two children of each designated six and replace idle groups in doubles. At a chosen height read the last sixes, then try one pair between the two families. For a continuing line require the first two doubles before use of the first new six.
+- **Why.** This gives two separately changeable sets of earlier choices and a single trial depending on both.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, scheduled reuse and the extinction bound for this opening order.
+- **Challenge.** Drop one family, erase one choice, allow any child to continue, or let unrelated draws intervene. Removing the two-double requirement would need a new bound. The law supplies no height or reader.
 - **History.**
   - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.

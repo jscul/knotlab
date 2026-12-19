@@ -763,6 +763,10 @@ evidence: results and their status come from the records each entry links.
 | [A705](#a705--spend-every-name-alive-at-the-choice-by-one-written-rule) | Spend every name alive at the choice by one written rule | scaffold | Assumed |
 | [A706](#a706--read-two-drawn-choices-as-combining-when-a-paid-reading-each-leaves-is-refused-after-both-weak-or-a-list-is-removed-only-by-both-strong) | Read two drawn choices as combining when a paid reading each leaves is refused after both (weak), or a list is removed only by both (strong) | reading | Assumed |
 | [A707](#a707--read-the-memory-is-not-fixed-as-some-further-legal-route-makes-the-two-tables-renamings) | Read "the memory is not fixed" as "some further legal route makes the two tables renamings" | reading | Assumed |
+| [A708](#a708--count-minimal-loss-at-one-fixed-missing-word) | Count minimal loss at one fixed missing word | scaffold | Assumed |
+| [A709](#a709--count-matched-choices-and-separate-them-by-common-continuations) | Count matched choices and separate them by common continuations | scaffold | Assumed |
+| [A710](#a710--replace-each-carrier-by-specified-doubles-and-read-an-intact-six-internally) | Replace each carrier by specified doubles and read an intact six internally | scaffold | Assumed |
+| [A711](#a711--compare-word-exclusion-and-missing-words-on-three-references) | Compare word exclusion and missing words on three references | scaffold | Assumed |
 
 ## Entries
 
@@ -12127,3 +12131,47 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Read memory in law instead: whether the two branches' laws of the table up to renaming stay apart after every carrier is spent (the parts' shares differ, an urn effect, so far bookkeeping); a study comparing outcomes with equal part sizes would decide it.
 - **History.**
   - 2026-12-18 · Adopted for MEMORY-LIFETIME-20261218-001; narrowed by its referee to reachability.
+
+### A708 · Count minimal loss at one fixed missing word
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use disjoint pairs living together, require the entire batch legal somewhere, and keep the same old word at every omission.
+- **Why.** It separates loss of a single witness from exhaustion of interchangeable witnesses to one later permission.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, the bound on the number of payments in a strict joint loss.
+- **Challenge.** Dropping feasibility or projecting to parity lists changes the test. Keep this as an observer comparison and look for an actual later draw that uses it.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A709 · Count matched choices and separate them by common continuations
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use alternative matchings of the same four names, require every recombination legal up to a common trial and count single reversals there. Also compare responses to fixed later questions.
+- **Why.** Copies and a running disjunction can give a high input count with only one answer carried.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, the growing count of distinguishable earlier choices.
+- **Challenge.** Swap the matching, omit it, forget all role names and compare the full draw. The law would replace named probes if the difference appears in choices with no marked input.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A710 · Replace each carrier by specified doubles and read an intact six internally
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Prepare mixed sixes by four payments across two groups. After all choices, spend the remainders in doubles and the two issues of each matching in three doubles apiece. The last new six supplies an internal read or another switch.
+- **Why.** Both arms pay with the same resources and have a common exterior. Confinement tests one particular use.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, replacement, the matched erasure and reuse claims.
+- **Challenge.** Leave two issues intact, change the order or admit companion readings. Companions may bypass the intended six. Free continuation would have to supply a replacement procedure itself.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A711 · Compare word exclusion and missing words on three references
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Measure the deficit of the allowed relation on all words. Separately compare missing words with mixed groups at the same total, and joint outputs with the product of their separate supports.
+- **Why.** The two relations are complements. Counting lists also weights odd and mixed even signs differently from counting words.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, the scale of the reported restriction.
+- **Challenge.** Use whole words instead of signs, keep the local factors, or merge and split the groups. These references are supplied measurements. The law need not compute any of them.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.

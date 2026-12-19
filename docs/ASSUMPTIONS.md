@@ -769,6 +769,8 @@ evidence: results and their status come from the records each entry links.
 | [A711](#a711--compare-word-exclusion-and-missing-words-on-three-references) | Compare word exclusion and missing words on three references | scaffold | Assumed |
 | [A712](#a712--watch-two-consecutive-draws-after-full-replacement) | Watch two consecutive draws after full replacement | scaffold | Assumed |
 | [A713](#a713--repeat-on-two-of-three-children-and-join-two-families) | Repeat on two of three children and join two families | scaffold | Assumed |
+| [A714](#a714--charge-all-living-descendants-against-one-total) | Charge all living descendants against one total | scaffold | Assumed |
+| [A715](#a715--widen-two-families-by-internal-payments-and-compare-the-same-four-payers) | Widen two families by internal payments and compare the same four payers | scaffold | Assumed |
 
 ## Entries
 
@@ -12197,5 +12199,27 @@ evidence: results and their status come from the records each entry links.
 - **Why.** This gives two separately changeable sets of earlier choices and a single trial depending on both.
 - **Rests on it.** NEEDED-CHOICES-20261219-001, scheduled reuse and the extinction bound for this opening order.
 - **Challenge.** Drop one family, erase one choice, allow any child to continue, or let unrelated draws intervene. Removing the two-double requirement would need a new bound. The law supplies no height or reader.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A714 · Charge all living descendants against one total
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use the full set of living names with a single global total in the reference. Independent binary groups are free or mixed. Each intact six used to bound a replaced group stays together in a reference group.
+- **Why.** This counts any extra restriction, including separate fixed parities. One last intact six can change each descendant total in the reference.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, the permanent lower bound after complete replacement.
+- **Challenge.** Merge groups, split a six, remove a separate descendant or give each part its own parity. The last three can invalidate the comparison. Check the bound on one part if it retains all the descendants.
+- **History.**
+  - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A715 · Widen two families by internal payments and compare the same four payers
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Double and cross once in each of A,B. Leave the two triples alone. Cross the latest two mixed groups in each family to provide enough groups of size at least four. Match quartets within families or across them and read D and E.
+- **Why.** All choices spend the same resources with the same immediate menus, while the two triples can sometimes be constant.
+- **Rests on it.** NEEDED-CHOICES-20261219-001, the bounded whole cost before replacement and the count of answers retained.
+- **Challenge.** Omit a choice, exchange partners, require full turnover or use the discarded third-child expansion. Match issue identity by a common payer to test whether the result depends on names.
 - **History.**
   - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.

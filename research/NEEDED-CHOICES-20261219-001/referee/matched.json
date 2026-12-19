@@ -1,0 +1,189 @@
+{
+  "bypasses": {
+    "A0": [
+      true,
+      true
+    ],
+    "A1": [
+      true,
+      true
+    ],
+    "B0": [
+      true,
+      true
+    ],
+    "B1": [
+      true,
+      true
+    ],
+    "D": [
+      false,
+      true
+    ],
+    "X0": [
+      true,
+      true
+    ],
+    "X1": [
+      true,
+      true
+    ],
+    "X2": [
+      true,
+      true
+    ],
+    "Y0": [
+      true,
+      true
+    ],
+    "Y1": [
+      true,
+      true
+    ],
+    "Y2": [
+      true,
+      true
+    ]
+  },
+  "companion_readers": {
+    "False": {
+      "exact_subset_count": 4,
+      "example": [
+        "A0",
+        "B0",
+        "X",
+        "Y"
+      ],
+      "single_D_companion_pair_types": 6,
+      "size": 4
+    },
+    "True": {
+      "exact_subset_count": 36,
+      "example": [
+        "A0",
+        "B0",
+        "X0",
+        "X1",
+        "Y0",
+        "Y1"
+      ],
+      "single_D_companion_pair_types": 10,
+      "size": 6
+    }
+  },
+  "controls": {
+    "exchange_across_partners": true,
+    "omitting_the_quartet_supports_odd": [
+      true,
+      true
+    ],
+    "one_erasing_draw_suffices": true,
+    "reverse_across": true,
+    "reverse_within": true
+  },
+  "erasure": {
+    "across": [
+      0,
+      0
+    ],
+    "within": [
+      1232,
+      1024
+    ]
+  },
+  "menus": {
+    "2": {
+      "0": "0",
+      "1": "1/10960",
+      "distinct_full_word_counts": 2,
+      "histories": 2
+    },
+    "4": {
+      "0": "0",
+      "1": "1/23016",
+      "2": "1/33096",
+      "3": "1/43176",
+      "distinct_full_word_counts": 4,
+      "histories": 8
+    },
+    "6": {
+      "0": "0",
+      "1": "1/35072",
+      "2": "1/50432",
+      "3": "1/65792",
+      "4": "1/81152",
+      "5": "1/96512",
+      "distinct_full_word_counts": 6,
+      "histories": 32
+    }
+  },
+  "named_routes_at_two": {
+    "across": {
+      "draws_before_refusal": 38,
+      "final": "0",
+      "prefix": "1/638214415390375922167945875166647443993220227676410293043634757162593551857471162792138333782471343708569600000000000000000"
+    },
+    "within": {
+      "complete": "1/25643226107774651597248825488753526785180514258725666350285485289290437726204319408263013381208597190240790118400000000000000000000",
+      "draws": 39,
+      "final": "1/10960"
+    }
+  },
+  "reuse": {
+    "across": [
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "within": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "seconds": 0.133,
+  "sections": {
+    "across=False,replace=False": {
+      "00": 617725440000,
+      "01": 238878720000,
+      "10": 649921968000,
+      "11": 658907136000
+    },
+    "across=False,replace=True": {
+      "00": 6473569268736000000,
+      "01": 2387234861568000000,
+      "10": 6919275655699200000,
+      "11": 6905140553318400000
+    },
+    "across=True,replace=False": {
+      "00": 458472960000,
+      "01": 0,
+      "10": 458597808000,
+      "11": 489037824000
+    },
+    "across=True,replace=True": {
+      "00": 5023670989824000000,
+      "01": 0,
+      "10": 5057168257555200000,
+      "11": 5358582389145600000
+    }
+  },
+  "seed": {
+    "first_birth_missing": 1920,
+    "supply_profiles": 8
+  },
+  "subset_questions": {
+    "2": 2,
+    "4": 8,
+    "6": 32
+  }
+}

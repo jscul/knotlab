@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1383 current results** and 5 superseded ones, from 1045 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1391 current results** and 5 superseded ones, from 1046 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 944 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 952 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1045 epics with their closures
+- [Epics](#epics): all 1046 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2876,6 +2876,30 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-16 · Same-origin payers decide which joint restriction occurs** (`WHOLE-CHOICES-20261216-001-D004`).
   The exactly-one-odd restriction requires and suffices for at least one same-birth receiving pair. Thus matched payer origins cannot transfer variation in this class.
   [proof P001](proofs/WHOLE-CHOICES-20261216-001B/WHOLE-CHOICES-20261216-001B-P001_transfer/proof.md), [epic closure](proofs/WHOLE-CHOICES-20261216-001Z/WHOLE-CHOICES-20261216-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Four payments can jointly remove one missing word, five cannot** (`NEEDED-CHOICES-20261219-001-D001`).
+  A loss needing all k payments requires a single condition on at least k plus one independent parities. Four payments attain the maximum, even though just two groups of interchangeable names suffice.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001A/NEEDED-CHOICES-20261219-001A-P001_word_loss/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · The fraction of words excluded by the law tends to zero on every history** (`NEEDED-CHOICES-20261219-001-D002`).
+  The excluded fraction is at most one half times 31/32 raised to the ceiling of t/4. The exclusion in bits therefore vanishes uniformly, independent of how the legal pairs were chosen.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001A/NEEDED-CHOICES-20261219-001A-P001_word_loss/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · One later birth can need arbitrarily many earlier choices after full replacement** (`NEEDED-CHOICES-20261219-001-D003`).
+  Every subset of the choices can be tested by a common continuation whose last payment requires at least one retained within matching. All indexed histories remain distinguishable after every original carrier is spent, but a continuation confined to one intact issue can see at most three nonempty sign supports.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001B/NEEDED-CHOICES-20261219-001B-P001_choices/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Two unmarked draws separate arbitrarily many reached histories** (`NEEDED-CHOICES-20261219-001-D004`).
+  The chance that both payers of the second birth came from the first strictly decreases with the number of within matchings. This gives an unbounded number of distinct free draw laws without designating an old name.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001C/NEEDED-CHOICES-20261219-001C-P001_renewal/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Two growing families jointly decide one birth but the specified linked repetition ends** (`NEEDED-CHOICES-20261219-001-D005`).
+  One common final pair requires a within matching in each of two families of arbitrarily many choices. Every prescribed finite instance occurs on separate starts almost surely, but the probability of a continuing line through n required openings from a fixed start is at most (2/5)^n even when any of three children may continue.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001C/NEEDED-CHOICES-20261219-001C-P001_renewal/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A nonzero whole-word loss has a uniform minimum** (`NEEDED-CHOICES-20261219-001-D006`).
+  If any reference word lies outside the missing table, at least 7/2916 of the reference does. Projecting to a subset of groups can instead give arbitrarily small positive losses.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001D/NEEDED-CHOICES-20261219-001D-P001_deficit/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · One later permission can need unboundedly many choices at fixed whole-table cost** (`NEEDED-CHOICES-20261219-001-D007`).
+  Every choice is pivotal at a fixed deficit of about 0.661 bits relative to mixed groups with the remaining triples free at one total. All settings with any cross-family matching yield a second identical table at about 1.277 bits, so the law retains only whether a crossing occurred.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001E/NEEDED-CHOICES-20261219-001E-P001_turnover/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Fully replacing mixed groups forces a permanent cost** (`NEEDED-CHOICES-20261219-001-D008`).
+  Once all names of m earlier disjoint groups of at most six that always mix have been spent, the deficit in bits has a linear lower bound in m at every subsequent cut. Under uniform eligible first names and legal partners this global deficit tends to infinity almost surely.
+  [proof P001](proofs/NEEDED-CHOICES-20261219-001E/NEEDED-CHOICES-20261219-001E-P001_turnover/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -5339,4 +5363,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-18 | Does a name taken by a third knot let growth read inside a hank? (`THIRD-KNOT-20261218-001`) | — | [folder](research/THIRD-KNOT-20261218-001/) |
 | 2026-12-18 | Do three-name flips grow a space or a tree? (`THREE-FLIP-20261218-001`) | — | [folder](research/THREE-FLIP-20261218-001/) |
 | 2026-12-18 | Do seed and grown-root step balls agree near closing weight 3.748? (`WEAVE-ROOTS-20261218-001`) | — | [folder](research/WEAVE-ROOTS-20261218-001/) |
+| 2026-12-19 | How many earlier choices can one later permission need? (`NEEDED-CHOICES-20261219-001`) | [closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md) | [folder](research/NEEDED-CHOICES-20261219-001/) |
 

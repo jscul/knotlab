@@ -42,7 +42,7 @@ The new measurements and supplied choices are recorded in A708–A715. Full repl
 Eight accepted discovery records and their [closure receipt](discovery_disposition.json) passed scoped validation. The proof families, registration digests, links and scope state passed their focused checks. The separate tracker check reported zero errors and 182 existing warnings. A wider checkpoint flags an unrelated local edit removing a required sentence on peer tasks. The unchanged policy check passed against the committed policy files at the starting revision and again at the current revision. No local instructions were reverted. The generated discovery index has disposition **maintenance required**.
 
 ## Final report as sent
-2026-12-19 23:33 UTC
+2026-12-19 23:34 UTC
 
 **Yes, one later birth can need arbitrarily many earlier choices at a fixed cost of 0.661 bits.** In that construction only one answer survives — whether any choice crossed between the two families. A different construction preserves a separate answer about every choice after all original carriers are replaced.
 
@@ -55,13 +55,13 @@ Eight accepted discovery records and their [closure receipt](discovery_dispositi
 
 **The denominator matters.** The fraction of all words the law excludes tends to zero on every history. Comparing the missing words with independent groups at one overall parity gives a different result. Replacing many always-mixed groups forces a growing cost, even with one old name left per group. Leaving two can cost zero.
 
-For any one missing word, at most **four** payments can be jointly necessary. A joint loss requiring two payments needs one condition on at least three independent parities. Two physical groups suffice.
+For any one missing word, at most **four** disjoint payments can be jointly necessary to remove it. A joint loss requiring two payments needs one condition on at least three independent parities. Two physical groups suffice.
 
 After full replacement, 34,746 legal pairs had identical prices across eight histories. Yet the chance that both payers of the second free birth came from the first ranged from **0.0935% to 0.1039%**. A later meeting could also require a qualifying choice in each of two growing families. We supplied the preparations. Ordinary logic also admits a world that never changes.
 
 **Next step:** Research directions — No next action selected
 
-**STOP** on these mechanisms. The advisor’s proposed tests passed independent review. The prescribed chain cannot sustain itself, and companions can bypass the designated output.
+**STOP** on these mechanisms. The advisor challenged the construction and independent reviewers verified the revised proof. The prescribed chain ends almost surely. Six companion readings can bypass the designated output.
 
 | # | Direction | Payoff | Concreteness | First step → stop when | Status |
 |---|---|---|---|---|---|
@@ -70,8 +70,12 @@ After full replacement, 34,746 legal pairs had identical prices across eight his
 
 The first would advance recursion. No opening yet escapes the interruption bound while requiring its own output. The second would separate memory from sensitivity, but the fixed-cost example retains just two tables.
 
-**Corrections:** None to prior claims. The provisional samples and 231 flags remain unassessed.  
-**Goals:** G19 advanced. Recursion remains open under B510.  
-**Assumptions:** A708–A715 record the supplied comparisons.  
-**Scaffolds:** The matchings, reading order and reference groups were chosen. Both free draws retained all competitors.  
+**Corrections:** None to prior claims. The provisional samples and 231 flags remain unassessed.
+
+**Goals:** G19 advanced. Recursion remains open under B510.
+
+**Assumptions:** A708–A715 record the supplied comparisons.
+
+**Scaffolds:** The matchings, reading order and reference groups were chosen. Both free draws retained all competitors.
+
 **Basket:** WIDENING-ROSTERS-20261125-001#1, LINKED-UNDER-CAP-20261126-001#1 and TWO-RECEPTIONS-20261126-001#1 were deferred because none tests reuse of the actual joint product.

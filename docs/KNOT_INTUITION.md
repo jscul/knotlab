@@ -8203,6 +8203,21 @@ So holes come in two kinds:
     Whether to admit least-violation states as allowed remains the owner's
     decision.
 
+11. **What can growth discover about itself?** A distinction can matter in two
+    different ways. If any one of many earlier choices would change a later
+    permission, that still leaves open how many different answers have survived.
+    In [one example](../research/NEEDED-CHOICES-20261219-001/decision.md) a single crossing
+    settles the answer. At the history with no crossing every choice matters.
+    After one crossing nothing in the resulting relation says which choice it was.
+
+    In a second example all the names have been replaced and the next legal
+    pairs are identical. Two free draws can still differ in how often the second
+    spends two names from the first. Specified later questions can recover each
+    earlier choice separately. What supplies those questions? We supplied them.
+    Even when arbitrarily long records occur on different starts, one such
+    sequence of linked uses almost surely ends. The open test is whether the
+    product of a joint use can renew the conditions for a richer use of its own.
+
 ## Testing ideas
 
 The [knot laboratory](../tools/knotlab/README.md) computes every verdict above

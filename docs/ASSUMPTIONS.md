@@ -810,6 +810,7 @@ evidence: results and their status come from the records each entry links.
 | [A752](#a752--share-the-order-even-after-acceptance) | Share the order even after acceptance | scaffold | Assumed |
 | [A753](#a753--score-opportunities-at-fixed-periods-in-the-continuing-part) | Score opportunities at fixed periods in the continuing part | scaffold | Assumed |
 | [A754](#a754--distinguish-a-needed-product-from-a-needed-partner) | Distinguish a needed product from a needed partner | scaffold | Assumed |
+| [A755](#a755--test-all-available-replacement-partners-until-a-later-payment-settles-the-exchange) | Test all available replacement partners until a later payment settles the exchange | scaffold | Assumed |
 
 ## Entries
 
@@ -12689,5 +12690,16 @@ evidence: results and their status come from the records each entry links.
 - **Why.** A difference at surviving source names can persist without a separate contribution in the new product.
 - **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the obstruction to joint inheritance and its scope.
 - **Challenge.** Remove the withholding, compare different group sizes, ask for prices and try alternatives that are not permutations.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A755 · Test all available replacement partners until a later payment settles the exchange
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Register every pair of untouched ordinary groups outside the sources. Test the first qualifying ordered payment, keeping one original payer fixed and swapping its partner with the later second payer. Require different numbers of missing words at the changed birth for both choices of fixed payer.
+- **Why.** This asks whether a genuine change in both paid histories can disappear exactly, even while other payments use their consequences.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the delay until exact agreement and the count of early uses.
+- **Challenge.** Require a single donor in advance, drop the different-count test, insist on exactly equal intermediate prices, allow a double or follow a separated part.
 - **History.**
   - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

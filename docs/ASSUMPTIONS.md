@@ -793,6 +793,9 @@ evidence: results and their status come from the records each entry links.
 | [A735](#a735--balance-each-enabled-choice-with-its-opposite) | Balance each enabled choice with its opposite | scaffold | Assumed |
 | [A736](#a736--compare-surviving-old-alternatives-by-a-common-list) | Compare surviving old alternatives by a common list | scaffold | Assumed |
 | [A737](#a737--keep-physical-draws-common-until-refusal-or-redraw) | Keep physical draws common until refusal or redraw | scaffold | Assumed |
+| [A738](#a738--track-a-continuing-supply-in-fixed-windows) | Track a continuing supply in fixed windows | scaffold | Assumed |
+| [A739](#a739--rematch-a-triple-and-compare-two-actual-products) | Rematch a triple and compare two actual products | scaffold | Assumed |
+| [A740](#a740--count-an-actual-joint-use-before-the-first-refusal) | Count an actual joint use before the first refusal | scaffold | Assumed |
 
 ## Entries
 
@@ -12485,5 +12488,38 @@ evidence: results and their status come from the records each entry links.
 - **Why.** A rival without a legal payment on the requested pair needs a defined comparison if it is to continue.
 - **Rests on it.** CHANGING-PARTNERS-20261219-001, the implication from eventual draw agreement to equality.
 - **Challenge.** Use another coupling with unchanged marginals. Test how roster identifications and inside-part alternatives change a later effect.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A738 · Track a continuing supply in fixed windows
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use the established stopped tracking of ordinary mixed groups from finite observed launches. Divide each interval of global ranks from a power of two to its double into four equal periods. Record every qualified payment on groups untouched since the window began.
+- **Why.** The observation has to be fixed before seeing the later uses. Other draws still count.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, the almost sure counts of new choices in a single continuing part.
+- **Challenge.** Vary the order of payers and the relative lengths. Do not condition draws on a successful launch.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A739 · Rematch a triple and compare two actual products
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Record a triple crossing with a six, later payment of the separate pair, and one further birth there. Compare on the same roster with a double first and the other crossing later. Keep the first payers matched.
+- **Why.** The alternative uses the same available inputs and supplies a concrete independent variation.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, which paid uses depend on a particular earlier matched choice.
+- **Challenge.** Leave out the third payment. Reverse first payers, use unmarked part sizes and compare all simultaneous switches with a common external partner.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A740 · Count an actual joint use before the first refusal
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** For an observed payment of two still available outputs demand that either individual rematching would disallow the same named payment after the actual prefix.
+- **Why.** Requiring an actual joint use is stricter than detecting a word or evaluating alternative trials.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, the frequency of new joint uses.
+- **Challenge.** Allow a different legal partner after refusal, test other payments with the same roster, or demand a further consequence unique to the actual product.
 - **History.**
   - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

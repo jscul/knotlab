@@ -816,6 +816,7 @@ evidence: results and their status come from the records each entry links.
 | [A758](#a758--compare-a-return-at-a-payment-with-one-seen-at-a-sampled-rank) | Compare a return at a payment with one seen at a sampled rank | scaffold | Assumed |
 | [A759](#a759--hold-the-next-first-payer-fixed-across-release-routes) | Hold the next first payer fixed across release routes | scaffold | Assumed |
 | [A760](#a760--distinguish-an-inherited-table-from-a-new-effect-of-division) | Distinguish an inherited table from a new effect of division | scaffold | Assumed |
+| [A761](#a761--compare-one-separated-part-with-the-same-names-at-fixed-earlier-exterior) | Compare one separated part with the same names at fixed earlier exterior | scaffold | Assumed |
 
 ## Entries
 
@@ -12761,5 +12762,16 @@ evidence: results and their status come from the records each entry links.
 - **Why.** A division can preserve earlier relationships with no transfer from the names that leave. A competing part can change the delay or even which part looks smaller.
 - **Rests on it.** RETURN-BIAS-20261219-001, the larger-daughter test and its interpretation.
 - **Challenge.** Change the sister size, withhold the splitting product, compare what the tested names could do together before division and eliminate all common fixed exterior signs.
+- **History.**
+  - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A761 · Compare one separated part with the same names at fixed earlier exterior
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Hold every other name fixed in one supported missing word and read the complete table on the tested survivors. Compare with the actual daughter, then with several daughters together and after a longer interval.
+- **Why.** Each old exterior setting supplies a candidate explanation. An observed projection, an intersection of two answers and one such setting need not agree.
+- **Rests on it.** RETURN-BIAS-20261219-001, the test of whether division makes a new table on old names.
+- **Challenge.** Keep all settings possible instead. Require a payment witnessing the difference and check whether it could have been made earlier.
 - **History.**
   - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

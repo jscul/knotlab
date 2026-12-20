@@ -798,6 +798,8 @@ evidence: results and their status come from the records each entry links.
 | [A740](#a740--count-an-actual-joint-use-before-the-first-refusal) | Count an actual joint use before the first refusal | scaffold | Assumed |
 | [A741](#a741--exchange-partners-in-two-successive-payments) | Exchange partners in two successive payments | scaffold | Assumed |
 | [A742](#a742--follow-the-first-payment-of-a-nominated-issue) | Follow the first payment of a nominated issue | scaffold | Assumed |
+| [A743](#a743--keep-each-alternative-growing-from-a-ready-cut) | Keep each alternative growing from a ready cut | scaffold | Assumed |
+| [A744](#a744--use-earlier-separation-to-certify-later-refusal) | Use earlier separation to certify later refusal | scaffold | Assumed |
 
 ## Entries
 
@@ -12545,5 +12547,27 @@ evidence: results and their status come from the records each entry links.
 - **Why.** This selects one succession before learning its later draws without giving it a different draw price.
 - **Rests on it.** CHANGING-PARTNERS-20261219-001, the claim of indefinitely repeated use in a surviving part.
 - **Challenge.** Mark a different slot, require the particular assignment to be essential, or demand simultaneous retention of earlier choices.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A743 · Keep each alternative growing from a ready cut
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** At one registered cut compare every single earlier change and their combinations to the actual draw using the same uniform first name and ranking. Follow each rival directly against the actual roster, matching each displaced survivor and all fresh slots.
+- **Why.** The law determines each history separately. The comparison determines what counts as the same draw across histories.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, persistent sensitivity after all histories have made successful payments.
+- **Challenge.** Use other common-first couplings, decline to identify a displaced name as an input to the final trial, or exchange the roles of first and second.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A744 · Use earlier separation to certify later refusal
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Trace the descendants of each newly separate six through a rival history and mark subsets among actual tracked groups. Require real later payments forbidden across the separation.
+- **Why.** An unoffered meeting follows from separation even when details of the words have changed.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, tracking many individually changed histories and a common later effect.
+- **Challenge.** Check joint settings, two distinct tests and a completely different alignment. Do not infer that an actual branch stores these labels.
 - **History.**
   - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

@@ -796,6 +796,8 @@ evidence: results and their status come from the records each entry links.
 | [A738](#a738--track-a-continuing-supply-in-fixed-windows) | Track a continuing supply in fixed windows | scaffold | Assumed |
 | [A739](#a739--rematch-a-triple-and-compare-two-actual-products) | Rematch a triple and compare two actual products | scaffold | Assumed |
 | [A740](#a740--count-an-actual-joint-use-before-the-first-refusal) | Count an actual joint use before the first refusal | scaffold | Assumed |
+| [A741](#a741--exchange-partners-in-two-successive-payments) | Exchange partners in two successive payments | scaffold | Assumed |
+| [A742](#a742--follow-the-first-payment-of-a-nominated-issue) | Follow the first payment of a nominated issue | scaffold | Assumed |
 
 ## Entries
 
@@ -12521,5 +12523,27 @@ evidence: results and their status come from the records each entry links.
 - **Why.** Requiring an actual joint use is stricter than detecting a word or evaluating alternative trials.
 - **Rests on it.** CHANGING-PARTNERS-20261219-001, the frequency of new joint uses.
 - **Challenge.** Allow a different legal partner after refusal, test other payments with the same roster, or demand a further consequence unique to the actual product.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A741 · Exchange partners in two successive payments
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Test each birth against a successful exchange preserving the ordered first payers and all four names at that and the next draw in its continuing part. Use a direct successor spending an original issue name in that part.
+- **Why.** The later table must distinguish the specific pairing if it needs that pairing.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, the obstruction to infinite direct chains of necessary assignments.
+- **Challenge.** Count indirect effects instead, change the first payers or follow separated groups.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A742 · Follow the first payment of a nominated issue
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Mark an ordinary fresh six and follow its first touch. Restart after any hit other than a crossing between different tracked groups. Count partners from the ready records on the same actual history.
+- **Why.** This selects one succession before learning its later draws without giving it a different draw price.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, the claim of indefinitely repeated use in a surviving part.
+- **Challenge.** Mark a different slot, require the particular assignment to be essential, or demand simultaneous retention of earlier choices.
 - **History.**
   - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

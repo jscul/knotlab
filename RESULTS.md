@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1391 current results** and 5 superseded ones, from 1046 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1402 current results** and 5 superseded ones, from 1047 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 952 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 963 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1046 epics with their closures
+- [Epics](#epics): all 1047 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2900,6 +2900,39 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-19 · Fully replacing mixed groups forces a permanent cost** (`NEEDED-CHOICES-20261219-001-D008`).
   Once all names of m earlier disjoint groups of at most six that always mix have been spent, the deficit in bits has a linear lower bound in m at every subsequent cut. Under uniform eligible first names and legal partners this global deficit tends to infinity almost surely.
   [proof P001](proofs/NEEDED-CHOICES-20261219-001E/NEEDED-CHOICES-20261219-001E-P001_turnover/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A matched successful birth carries a conjunction into another successful birth** (`PRODUCT-REUSE-20261219-001-D001`).
+  Every designated birth pays and odd support of the actual issue requires both the earlier opening and the Copy matching. Repetition transmits one response, sufficient for all internal uses.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001A/PRODUCT-REUSE-20261219-001A-P001_products/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Older companions can change whether a product is needed** (`PRODUCT-REUSE-20261219-001-D002`).
+  Any success on Copy at odd entrance also works on Clear there. Two trials using refusal or one positive sequence reaching an older companion can recover the answer, the latter with a prefix that need not pay in every case.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001A/PRODUCT-REUSE-20261219-001A-P001_products/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Reuniting all corresponding issues erases a matching** (`PRODUCT-REUSE-20261219-001-D003`).
+  When all the matched issues are joined by later payments, every earlier word has the same restoration test in both histories. Later births cannot recover this difference.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001A/PRODUCT-REUSE-20261219-001A-P001_products/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Separate recovery has a linear cost before or after turnover** (`PRODUCT-REUSE-20261219-001-D004`).
+  If each prescribed partner needs at most r switch settings, retaining all m binary answers requires deficit at least a positive constant times m/r. The bound uses actual words and includes serial schedules.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001B/PRODUCT-REUSE-20261219-001B-P001_capacity/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A short list of actual choices certifies a full table** (`PRODUCT-REUSE-20261219-001-D005`).
+  Holding at most a constant times D companion choices certifies inclusion, bounding recoverable bits by order D times the logarithm of two plus the number of varying payment positions. With arbitrary exterior histories a fixed part retains a logarithmic bound in total births.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001B/PRODUCT-REUSE-20261219-001B-P001_capacity/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Every freely linked line of fixed-even births on two original names ends** (`PRODUCT-REUSE-20261219-001-D006`).
+  The conditional mean is at most 7585/7644 under uniform eligible first name then uniform legal partner. This gives almost sure extinction even allowing a later choice of line.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001C/PRODUCT-REUSE-20261219-001C-P001_renewal/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Which paid pairs force an even new six** (`PRODUCT-REUSE-20261219-001-D007`).
+  Apart from a separate opposed pair, only a sequence consisting entirely of four-place C conditions between the names forces the new sign. A single original name can participate in such a transmission.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001C/PRODUCT-REUSE-20261219-001C-P001_renewal/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Separate answers can be kept in which product stays** (`PRODUCT-REUSE-20261219-001-D008`).
+  There is no extra loss when the membership and total of each part are supplied. With only one overall total the price is exactly log2(31/15) bits per answer, and interchanging the paired products matches the unmarked tables.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001D/PRODUCT-REUSE-20261219-001D-P001_parts/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A later use can distinguish routed products at equal sizes** (`PRODUCT-REUSE-20261219-001-D009`).
+  The next free birth selects the smaller part and releases two pairs there with probability 3/224 on one arm and zero on the other. Before the prescription the arms differ only by a permutation.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001D/PRODUCT-REUSE-20261219-001D-P001_parts/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · One original payer and two independent successful products can control the next birth** (`PRODUCT-REUSE-20261219-001-D010`).
+  The actual new six admits odd support exactly when the original supports odd or at least one choice was within. A further matched conjunction can still require that single binary answer.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001E/PRODUCT-REUSE-20261219-001E-P001_extension/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Allowing even one original payer still gives almost sure extinction** (`PRODUCT-REUSE-20261219-001-D011`).
+  An exact upper estimate gives fewer than 0.9974 children on average and almost surely no endless such line. An intervening open generation lies outside this count.
+  [proof P001](proofs/PRODUCT-REUSE-20261219-001E/PRODUCT-REUSE-20261219-001E-P001_extension/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -5364,4 +5397,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-18 | Do three-name flips grow a space or a tree? (`THREE-FLIP-20261218-001`) | — | [folder](research/THREE-FLIP-20261218-001/) |
 | 2026-12-18 | Do seed and grown-root step balls agree near closing weight 3.748? (`WEAVE-ROOTS-20261218-001`) | — | [folder](research/WEAVE-ROOTS-20261218-001/) |
 | 2026-12-19 | How many earlier choices can one later permission need? (`NEEDED-CHOICES-20261219-001`) | [closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md) | [folder](research/NEEDED-CHOICES-20261219-001/) |
+| 2026-12-19 | Can a successful joint birth supply a necessary next input? (`PRODUCT-REUSE-20261219-001`) | [closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md) | [folder](research/PRODUCT-REUSE-20261219-001/) |
 

@@ -8285,6 +8285,17 @@ So holes come in two kinds:
     make a meeting possible and which exact pairing its result preserves
     are different questions.
 
+    [Collective renewal](../research/COLLECTIVE-RENEWAL-20261219-001/decision.md).
+    Two histories can exclude equally many words in each part,
+    yet differ in which choices can coexist. The next partner can then
+    release more groups in one history. After all the names have gone,
+    that difference can still affect how often a part acts. Even in a
+    part where new restrictions keep appearing and actually change a
+    birth, the long-run counts can follow the same law. To test what
+    one birth inherited, keep its entire paid history and change only
+    the ordering of the partners that were never chosen. If that removes
+    all the earlier requirements, the claim needed that extra ordering.
+
 ## Testing ideas
 
 The [knot laboratory](../tools/knotlab/README.md) computes every verdict above

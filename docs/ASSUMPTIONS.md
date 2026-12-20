@@ -791,6 +791,8 @@ evidence: results and their status come from the records each entry links.
 | [A733](#a733--refresh-the-groups-at-a-specified-cut) | Refresh the groups at a specified cut | scaffold | Assumed |
 | [A734](#a734--let-a-second-matching-keep-or-erase-each-earlier-choice) | Let a second matching keep or erase each earlier choice | scaffold | Assumed |
 | [A735](#a735--balance-each-enabled-choice-with-its-opposite) | Balance each enabled choice with its opposite | scaffold | Assumed |
+| [A736](#a736--compare-surviving-old-alternatives-by-a-common-list) | Compare surviving old alternatives by a common list | scaffold | Assumed |
+| [A737](#a737--keep-physical-draws-common-until-refusal-or-redraw) | Keep physical draws common until refusal or redraw | scaffold | Assumed |
 
 ## Entries
 
@@ -12463,3 +12465,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Exchange the two roles, remove the extra units, allow separate trials and test what persists with unmarked roles.
 - **History.**
   - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A736 · Compare surviving old alternatives by a common list
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** On a single free history take any finite cut. For each rival on corresponding names follow the same positive list until refusal. Also ask which positive continuations would be possible now.
+- **Why.** This distinguishes use of an older choice from conditioning on a different history after use.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, which old answers can remain available to growth.
+- **Challenge.** Compare literal words, prices, and every legal list. Allow a different successful payment on the rival as a separate intervention.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A737 · Keep physical draws common until refusal or redraw
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Compare on corresponding rosters. To allow divergent but legal changes use one uniform first name and common uniform order on possible partners, then identify the two exchanged survivors and match fresh slots.
+- **Why.** A rival without a legal payment on the requested pair needs a defined comparison if it is to continue.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, the implication from eventual draw agreement to equality.
+- **Challenge.** Use another coupling with unchanged marginals. Test how roster identifications and inside-part alternatives change a later effect.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

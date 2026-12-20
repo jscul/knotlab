@@ -776,6 +776,8 @@ evidence: results and their status come from the records each entry links.
 | [A718](#a718--compare-serial-choices-at-a-common-payer-and-a-common-product-reference) | Compare serial choices at a common payer and a common product reference | scaffold | Assumed |
 | [A719](#a719--follow-all-fixed-even-births-using-two-names-of-the-previous-six) | Follow all fixed-even births using two names of the previous six | scaffold | Assumed |
 | [A720](#a720--charge-separately-for-each-independent-total-before-reporting-the-remaining-cost) | Charge separately for each independent total before reporting the remaining cost | scaffold | Assumed |
+| [A721](#a721--count-a-fixed-even-issue-on-even-one-original-name) | Count a fixed-even issue on even one original name | scaffold | Assumed |
+| [A722](#a722--force-either-sign-requirement-by-reading-a-matched-disjunction) | Force either sign requirement by reading a matched disjunction | scaffold | Assumed |
 
 ## Entries
 
@@ -12281,5 +12283,27 @@ evidence: results and their status come from the records each entry links.
 - **Why.** A second total or its membership can tell a previous choice.
 - **Rests on it.** PRODUCT-REUSE-20261219-001, the separation price and named tests after release.
 - **Challenge.** Remove role information, leave a released pair unspent or realign the descendants by their legal menus.
+- **History.**
+  - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A721 · Count a fixed-even issue on even one original name
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Allow any fixed-even new six using one or two names of the original fixed-even issue. Bound the effect of the other descendants by keeping separate groups whose two signs remain possible and charging unresolved trials against extinction.
+- **Why.** A transfer through one original name escapes the two-name test.
+- **Rests on it.** PRODUCT-REUSE-20261219-001, the stronger test of renewal across all draws.
+- **Challenge.** Use an issue fixed only later, remove both original payers from the requirement or use a relation among two open issues.
+- **History.**
+  - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A722 · Force either sign requirement by reading a matched disjunction
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** On the two earlier issues of the one-name example use a matched disjunction then read its output odd. Compare both matchings alongside the omitted readings.
+- **Why.** The payments leading to the last issue succeed even when the original command to read a sign is changed.
+- **Rests on it.** PRODUCT-REUSE-20261219-001, the two-choice version of transfer on one old payer.
+- **Challenge.** Omit either reading, follow a different companion and compare the two original entrance signs.
 - **History.**
   - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.

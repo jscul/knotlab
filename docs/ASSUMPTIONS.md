@@ -800,6 +800,7 @@ evidence: results and their status come from the records each entry links.
 | [A742](#a742--follow-the-first-payment-of-a-nominated-issue) | Follow the first payment of a nominated issue | scaffold | Assumed |
 | [A743](#a743--keep-each-alternative-growing-from-a-ready-cut) | Keep each alternative growing from a ready cut | scaffold | Assumed |
 | [A744](#a744--use-earlier-separation-to-certify-later-refusal) | Use earlier separation to certify later refusal | scaffold | Assumed |
+| [A745](#a745--keep-the-two-enabling-histories-together) | Keep the two enabling histories together | scaffold | Assumed |
 
 ## Entries
 
@@ -12569,5 +12570,16 @@ evidence: results and their status come from the records each entry links.
 - **Why.** An unoffered meeting follows from separation even when details of the words have changed.
 - **Rests on it.** CHANGING-PARTNERS-20261219-001, tracking many individually changed histories and a common later effect.
 - **Challenge.** Check joint settings, two distinct tests and a completely different alignment. Do not infer that an actual branch stores these labels.
+- **History.**
+  - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A745 · Keep the two enabling histories together
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Choose two ready records before drawing again. Keep a name for its individual question only while present by birth on all four histories, in ordinary groups of the designated part on both histories that kept the choice, and in the prescribed separate families on the others.
+- **Why.** Meeting the same partner should give the earlier answer for either value of the second choice.
+- **Rests on it.** CHANGING-PARTNERS-20261219-001, the persistent two-answer test and the distinction from an actual combined payment.
+- **Challenge.** Drop the matching or the common first, ask for repeated actual individual payments, or require a growing number of answers from one opening.
 - **History.**
   - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

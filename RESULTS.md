@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1402 current results** and 5 superseded ones, from 1047 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1408 current results** and 5 superseded ones, from 1048 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 963 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 969 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1047 epics with their closures
+- [Epics](#epics): all 1048 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2900,6 +2900,24 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-19 · Fully replacing mixed groups forces a permanent cost** (`NEEDED-CHOICES-20261219-001-D008`).
   Once all names of m earlier disjoint groups of at most six that always mix have been spent, the deficit in bits has a linear lower bound in m at every subsequent cut. Under uniform eligible first names and legal partners this global deficit tends to infinity almost surely.
   [proof P001](proofs/NEEDED-CHOICES-20261219-001E/NEEDED-CHOICES-20261219-001E-P001_turnover/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · The joint capabilities of two individually open sixes have two forms** (`OPEN-PRODUCTS-20261219-001-D001`).
+  The larger language occurs exactly when both issues can be odd together, equivalently when one supporting exterior permits both 00 and 11. Both languages occur, while actual separation and a supplied four-six counterexample have two other languages.
+  [proof P001](proofs/OPEN-PRODUCTS-20261219-001A/OPEN-PRODUCTS-20261219-001A-P001_open/proof.md), [epic closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A common exterior matters even when every sign pair occurs** (`OPEN-PRODUCTS-20261219-001-D002`).
+  The chosen two can pay together and can both be odd. No one exterior permits 00 and 11, and a sixteen-payment positive test is refused here and succeeds on the richer reached pair.
+  [proof P001](proofs/OPEN-PRODUCTS-20261219-001A/OPEN-PRODUCTS-20261219-001A-P001_open/proof.md), [epic closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A successful birth can read two open products after the entrance has entirely gone** (`OPEN-PRODUCTS-20261219-001-D003`).
+  Every specified birth succeeds and the fourth product admits odd exactly when the two earlier conditions both held. The unused sibling admits the same test, but all other newly formed companions together are insufficient.
+  [proof P001](proofs/OPEN-PRODUCTS-20261219-001B/OPEN-PRODUCTS-20261219-001B-P001_return/proof.md), [epic closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Arbitrarily many substitutes still carry a single answer** (`OPEN-PRODUCTS-20261219-001-D004`).
+  Each replacement splits the entrance sign as an ordinary integer sum, so only one terminal can be odd at a time. The existence of any nonoverlapping free sequence of n such operations from a fixed start has probability at most (4/15)^n, even allowing a choice of successor afterwards.
+  [proof P001](proofs/OPEN-PRODUCTS-20261219-001B/OPEN-PRODUCTS-20261219-001B-P001_return/proof.md), [epic closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · The allocation of equal word counts changes an unmarked free birth** (`OPEN-PRODUCTS-20261219-001-D005`).
+  At the same immediate offers, group sizes and total missing-word count, one uniform eligible name then legal partner increases the part count by at least 18u−2 with probability zero or 6480u²/((1824u−276)(144u−1)). The second tends to 15/608 under prescribed preparation and growing common deficit.
+  [proof P001](proofs/OPEN-PRODUCTS-20261219-001C/OPEN-PRODUCTS-20261219-001C-P001_renewal/proof.md), [epic closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A split counts the two families that supply it** (`OPEN-PRODUCTS-20261219-001-D006`).
+  A double gains no parts and a cross within a family of m gains m−1 parts. A cross between two families of sizes m and n gains m+n−2 parts.
+  [proof P001](proofs/OPEN-PRODUCTS-20261219-001C/OPEN-PRODUCTS-20261219-001C-P001_renewal/proof.md), [epic closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md)
 - **2026-12-19 · A matched successful birth carries a conjunction into another successful birth** (`PRODUCT-REUSE-20261219-001-D001`).
   Every designated birth pays and odd support of the actual issue requires both the earlier opening and the Copy matching. Repetition transmits one response, sufficient for all internal uses.
   [proof P001](proofs/PRODUCT-REUSE-20261219-001A/PRODUCT-REUSE-20261219-001A-P001_products/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
@@ -5397,5 +5415,6 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-18 | Do three-name flips grow a space or a tree? (`THREE-FLIP-20261218-001`) | — | [folder](research/THREE-FLIP-20261218-001/) |
 | 2026-12-18 | Do seed and grown-root step balls agree near closing weight 3.748? (`WEAVE-ROOTS-20261218-001`) | — | [folder](research/WEAVE-ROOTS-20261218-001/) |
 | 2026-12-19 | How many earlier choices can one later permission need? (`NEEDED-CHOICES-20261219-001`) | [closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md) | [folder](research/NEEDED-CHOICES-20261219-001/) |
+| 2026-12-19 | Can a joint answer pass through two individually open products? (`OPEN-PRODUCTS-20261219-001`) | [closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/OPEN-PRODUCTS-20261219-001/) |
 | 2026-12-19 | Can a successful joint birth supply a necessary next input? (`PRODUCT-REUSE-20261219-001`) | [closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md) | [folder](research/PRODUCT-REUSE-20261219-001/) |
 

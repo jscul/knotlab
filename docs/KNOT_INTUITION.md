@@ -8251,6 +8251,27 @@ So holes come in two kinds:
     can divide the names into many more independent parts in just one of the
     preparations. The law can use which possibilities coexist.
 
+    [Keep both answers](../research/KEEP-BOTH-20261219-001/decision.md). Try the same meeting after
+    each of four ways of making two earlier choices. It always succeeds.
+    One of its new names can now meet a particular partner exactly when
+    the first choice went one way, and another partner exactly when the
+    second choice did. Both questions survive the replacement of every
+    name that was present when those choices were made.
+
+    What if the new group itself pays? If it acts alone, one of the names
+    it leaves outside its last product can take its place for every earlier
+    partner. Keeping two products lets us ask a stronger question. Can a
+    further choice go one way together with at least one earlier choice?
+    A single list of meetings can need both products to answer that.
+    Separate trials would let us supply the final comparison ourselves.
+
+    We can keep adding choices this way by specifying the payments. Under
+    a uniform eligible first name and then a uniform legal partner, the
+    same history almost surely contains arbitrarily long finite examples
+    on different starts. Almost surely every line of these nonoverlapping
+    returns ends. We still need to know whether growth can keep making the conditions it needs
+    for richer combinations without our choice of payments.
+
 ## Testing ideas
 
 The [knot laboratory](../tools/knotlab/README.md) computes every verdict above

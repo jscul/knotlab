@@ -771,6 +771,9 @@ evidence: results and their status come from the records each entry links.
 | [A713](#a713--repeat-on-two-of-three-children-and-join-two-families) | Repeat on two of three children and join two families | scaffold | Assumed |
 | [A714](#a714--charge-all-living-descendants-against-one-total) | Charge all living descendants against one total | scaffold | Assumed |
 | [A715](#a715--widen-two-families-by-internal-payments-and-compare-the-same-four-payers) | Widen two families by internal payments and compare the same four payers | scaffold | Assumed |
+| [A716](#a716--use-the-last-two-names-for-the-common-successful-birth) | Use the last two names for the common successful birth | scaffold | Assumed |
+| [A717](#a717--separate-one-permitted-continuation-from-several-reports) | Separate one permitted continuation from several reports | scaffold | Assumed |
+| [A718](#a718--compare-serial-choices-at-a-common-payer-and-a-common-product-reference) | Compare serial choices at a common payer and a common product reference | scaffold | Assumed |
 
 ## Entries
 
@@ -12223,3 +12226,36 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Omit a choice, exchange partners, require full turnover or use the discarded third-child expansion. Match issue identity by a common payer to test whether the result depends on names.
 - **History.**
   - 2026-12-19 · Declared for NEEDED-CHOICES-20261219-001, comparing bounded exclusion with necessary earlier choices under the eight-name law.
+
+### A716 · Use the last two names for the common successful birth
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Double a mixed six three times. Compare two matchings of the same six child names with common first payers. Then pay twice into the same child of the matching, and spend the same last pair. Alternate with the matched four-name choice.
+- **Why.** This keeps the successful product and the spent names aligned.
+- **Rests on it.** PRODUCT-REUSE-20261219-001, the prescribed conjunction and its serial reuse.
+- **Challenge.** Omit a meeting, substitute a companion, allow all companion sequences, and let earlier companions participate too.
+- **History.**
+  - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A717 · Separate one permitted continuation from several reports
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** A single use asks if all the named payments through the last one can be made. Keep refusal, multiple fresh trials, observation of the whole table and tests reaching older companions as separate comparisons.
+- **Why.** They supply different information to the observer.
+- **Rests on it.** PRODUCT-REUSE-20261219-001, the scope of necessary reuse.
+- **Challenge.** Ask for a single positive continuation reaching one previous companion as well as current companions.
+- **History.**
+  - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A718 · Compare serial choices at a common payer and a common product reference
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use the same first payer at each corresponding birth and the same surviving names. Credit disjoint mixed groups inside each physical holder and independent letters, with one total. Fix membership when reading one part.
+- **Why.** A permutation of carriers or a supplied partition may itself tell the choices.
+- **Rests on it.** PRODUCT-REUSE-20261219-001, the marked bound on the number of independent answers.
+- **Challenge.** Count the cost of separate totals, vary the matching of payers and remove names supplied by the comparison.
+- **History.**
+  - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1424 current results** and 5 superseded ones, from 1050 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1432 current results** and 5 superseded ones, from 1051 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 985 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 993 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1050 epics with their closures
+- [Epics](#epics): all 1051 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2897,6 +2897,30 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-19 · Repeated joint uses do not certify indispensable assignments** (`CHANGING-PARTNERS-20261219-001-D007`).
   Almost surely on survival the fraction of counted joint meetings escaping a full-word exchange tends to zero in doubling windows. The first payer alone transmits the three ancestry marks to an issue.
   [proof P001](proofs/CHANGING-PARTNERS-20261219-001E/CHANGING-PARTNERS-20261219-001E-P001_extension/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A lasting payment difference at equal opening counts in every part** (`COLLECTIVE-RENEWAL-20261219-001-D001`).
+  Order and allocation of family restrictions change the leading coefficient of a two-payment event after every finite turnover. The two controls agree on the present menus, group sizes and true word count within each part.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001A/COLLECTIVE-RENEWAL-20261219-001A-P001_joint/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Late local counts suffice for every conditional response** (`COLLECTIVE-RENEWAL-20261219-001-D002`).
+  Local size and exact missing-word count recover the full table up to renaming, including its parity. The result is false at arbitrary reached cuts.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001B/COLLECTIVE-RENEWAL-20261219-001B-P001_limits/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A law for recurrent counts and actual releases** (`COLLECTIVE-RENEWAL-20261219-001-D003`).
+  The three guard counts and free letters have product Poisson occupation limits. Old intact sixes are released at positive rate although two guards eventually never pay together here.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001B/COLLECTIVE-RENEWAL-20261219-001B-P001_limits/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · More information than the part history and total restriction give** (`COLLECTIVE-RENEWAL-20261219-001-D004`).
+  A lower bound of order n to the power α/(2+α) bits survives the added controls. A matched exchange in different parts changes the probability of a response after turnover.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001C/COLLECTIVE-RENEWAL-20261219-001C-P001_reuse/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · One actual meeting under arbitrarily many simultaneous changes** (`COLLECTIVE-RENEWAL-20261219-001-D005`).
+  For each m infinitely many instances require all m settings at one draw and again after spending the receiving six. Fresh issues still give m separate answers.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001D/COLLECTIVE-RENEWAL-20261219-001D-P001_parts/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · The number of necessary inputs is not determined by the actual payments** (`COLLECTIVE-RENEWAL-20261219-001-D006`).
+  Changing unused rankings gives every count from zero to m. A literal common list before the test permits at most two of these choices to matter.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001D/COLLECTIVE-RENEWAL-20261219-001D-P001_parts/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Whole-issue necessity and each contributor’s necessity diverge** (`COLLECTIVE-RENEWAL-20261219-001-D007`).
+  Either contributor to a cross has a genuinely different substitute preserving a given sufficiently short positive continuation. A double has one test excluding every outside substitute with no use of the product.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001E/COLLECTIVE-RENEWAL-20261219-001E-P001_extension/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A later actual payment can undo the exact choice of either contributor** (`COLLECTIVE-RENEWAL-20261219-001-D008`).
+  Eventually every crossing has a successful exchange restoring all words within logarithmically many local draws. Its issue and descendants have been used at most once before that equality, never for sufficiently late guarded crossings.
+  [proof P001](proofs/COLLECTIVE-RENEWAL-20261219-001F/COLLECTIVE-RENEWAL-20261219-001F-P001_delay/proof.md), [epic closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md)
 - **2026-12-19 · One paid product can be necessary to recover each of many independent answers** (`KEEP-BOTH-20261219-001-D001`).
   One common name in the newly issued six can pay a specified partner exactly at the corresponding within choice. All binary answer vectors occur at linear word deficit.
   [proof P001](proofs/KEEP-BOTH-20261219-001A/KEEP-BOTH-20261219-001A-P001_joint/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
@@ -5463,6 +5487,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-18 | Do three-name flips grow a space or a tree? (`THREE-FLIP-20261218-001`) | — | [folder](research/THREE-FLIP-20261218-001/) |
 | 2026-12-18 | Do seed and grown-root step balls agree near closing weight 3.748? (`WEAVE-ROOTS-20261218-001`) | — | [folder](research/WEAVE-ROOTS-20261218-001/) |
 | 2026-12-19 | Can unrestricted growth accumulate independent uses by changing partners? (`CHANGING-PARTNERS-20261219-001`) | [closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/CHANGING-PARTNERS-20261219-001/) |
+| 2026-12-19 | Can collective organization renew under complete turnover? (`COLLECTIVE-RENEWAL-20261219-001`) | [closure](proofs/COLLECTIVE-RENEWAL-20261219-001Z/COLLECTIVE-RENEWAL-20261219-001Z-P001_conclusions/proof.md) | [folder](research/COLLECTIVE-RENEWAL-20261219-001/) |
 | 2026-12-19 | Can a successful joint birth keep both distinctions usable? (`KEEP-BOTH-20261219-001`) | [closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md) | [folder](research/KEEP-BOTH-20261219-001/) |
 | 2026-12-19 | How many earlier choices can one later permission need? (`NEEDED-CHOICES-20261219-001`) | [closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md) | [folder](research/NEEDED-CHOICES-20261219-001/) |
 | 2026-12-19 | Can a joint answer pass through two individually open products? (`OPEN-PRODUCTS-20261219-001`) | [closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/OPEN-PRODUCTS-20261219-001/) |

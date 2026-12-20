@@ -778,6 +778,8 @@ evidence: results and their status come from the records each entry links.
 | [A720](#a720--charge-separately-for-each-independent-total-before-reporting-the-remaining-cost) | Charge separately for each independent total before reporting the remaining cost | scaffold | Assumed |
 | [A721](#a721--count-a-fixed-even-issue-on-even-one-original-name) | Count a fixed-even issue on even one original name | scaffold | Assumed |
 | [A722](#a722--force-either-sign-requirement-by-reading-a-matched-disjunction) | Force either sign requirement by reading a matched disjunction | scaffold | Assumed |
+| [A723](#a723--confine-each-test-to-two-actual-unspent-issues) | Confine each test to two actual unspent issues | scaffold | Assumed |
+| [A724](#a724--select-the-two-siblings-before-testing-a-return) | Select the two siblings before testing a return | scaffold | Assumed |
 
 ## Entries
 
@@ -12307,3 +12309,25 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Omit either reading, follow a different companion and compare the two original entrance signs.
 - **History.**
   - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A723 · Confine each test to two actual unspent issues
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Compare all positive sequences on two disjoint groups of six fresh names and their descendants. Each six supports both parities. Hold the other names still without telling the observer their letters.
+- **Why.** A refusal, a separate trial or another product can change the question being asked.
+- **Rests on it.** OPEN-PRODUCTS-20261219-001, the classification of positive joint tests.
+- **Challenge.** Test separated products and prepared mixed groups, activate a sibling and check the question again.
+- **History.**
+  - 2026-12-19 · Declared for OPEN-PRODUCTS-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A724 · Select the two siblings before testing a return
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Choose two of the three groups created by spending the entrance in pairs. Make three payments between them, test each new issue for odd support and spend a fourth pair between the two remainders.
+- **Why.** This ensures a common surviving pair and tests what the intervening groups can jointly do after complete replacement.
+- **Rests on it.** OPEN-PRODUCTS-20261219-001, one prescribed return and its repetition.
+- **Challenge.** Change the siblings and payment order, omit each intermediate test and allow companions to substitute. Compare with free first and partner choices.
+- **History.**
+  - 2026-12-19 · Declared for OPEN-PRODUCTS-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.

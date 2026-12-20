@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1417 current results** and 5 superseded ones, from 1049 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1424 current results** and 5 superseded ones, from 1050 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 978 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 985 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1049 epics with their closures
+- [Epics](#epics): all 1050 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2876,6 +2876,27 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-16 · Same-origin payers decide which joint restriction occurs** (`WHOLE-CHOICES-20261216-001-D004`).
   The exactly-one-odd restriction requires and suffices for at least one same-birth receiving pair. Thus matched payer origins cannot transfer variation in this class.
   [proof P001](proofs/WHOLE-CHOICES-20261216-001B/WHOLE-CHOICES-20261216-001B-P001_transfer/proof.md), [epic closure](proofs/WHOLE-CHOICES-20261216-001Z/WHOLE-CHOICES-20261216-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · No old positive difference survives a common paid list forever** (`CHANGING-PARTNERS-20261219-001-D001`).
+  The established whole-list clock equals the end of payments across old classes. After redraw persistent disagreement requires at least logarithmically many discrepancies in log rank almost surely, even from a supplied family mismatch.
+  [proof P001](proofs/CHANGING-PARTNERS-20261219-001A/CHANGING-PARTNERS-20261219-001A-P001_joint/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Simultaneous new choices used in actual pairs** (`CHANGING-PARTNERS-20261219-001-D002`).
+  The counts of independently switchable founding records and of first meetings requiring two have positive limits divided by the continuing part size at window opening. Discarding names leaves just the number switched.
+  [proof P001](proofs/CHANGING-PARTNERS-20261219-001B/CHANGING-PARTNERS-20261219-001B-P001_limits/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Endless actual use without a chain of indispensable assignments** (`CHANGING-PARTNERS-20261219-001-D003`).
+  A line followed before seeing partners eventually uses new choices indefinitely. Almost surely after a finite stage at most two consecutive births on any line escape a four-group exchange with identical subsequent words.
+  [proof P001](proofs/CHANGING-PARTNERS-20261219-001C/CHANGING-PARTNERS-20261219-001C-P001_reuse/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · An old founding choice can keep ruling out actual meetings** (`CHANGING-PARTNERS-20261219-001-D004`).
+  Any finite number of specified individual changes can simultaneously keep forbidding actual draws after arbitrary turnovers with positive probability from a sufficiently large opening. Across fixed windows arbitrarily large such families occur on one actual history almost surely.
+  [proof P001](proofs/CHANGING-PARTNERS-20261219-001D/CHANGING-PARTNERS-20261219-001D-P001_parts/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Full records of chosen partners distinguish an exponential family** (`CHANGING-PARTNERS-20261219-001-D005`).
+  Distinct settings differing in d places disagree on partners at least d minus one times almost surely. The largest collection guaranteed to have pairwise different partner histories has size 2^(m−1).
+  [proof P001](proofs/CHANGING-PARTNERS-20261219-001D/CHANGING-PARTNERS-20261219-001D-P001_parts/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Two choices keep separate answers while jointly required again** (`CHANGING-PARTNERS-20261219-001-D006`).
+  From large openings there is a uniform positive chance of persistent separate offers and actual meetings refused in all three changed histories in every sufficiently late doubling window. Arbitrarily many disjoint pairs attain this comparison together almost surely, each against its own three rivals.
+  [proof P001](proofs/CHANGING-PARTNERS-20261219-001E/CHANGING-PARTNERS-20261219-001E-P001_extension/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Repeated joint uses do not certify indispensable assignments** (`CHANGING-PARTNERS-20261219-001-D007`).
+  Almost surely on survival the fraction of counted joint meetings escaping a full-word exchange tends to zero in doubling windows. The first payer alone transmits the three ancestry marks to an issue.
+  [proof P001](proofs/CHANGING-PARTNERS-20261219-001E/CHANGING-PARTNERS-20261219-001E-P001_extension/proof.md), [epic closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md)
 - **2026-12-19 · One paid product can be necessary to recover each of many independent answers** (`KEEP-BOTH-20261219-001-D001`).
   One common name in the newly issued six can pay a specified partner exactly at the corresponding within choice. All binary answer vectors occur at linear word deficit.
   [proof P001](proofs/KEEP-BOTH-20261219-001A/KEEP-BOTH-20261219-001A-P001_joint/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
@@ -5441,6 +5462,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-18 | Does a name taken by a third knot let growth read inside a hank? (`THIRD-KNOT-20261218-001`) | — | [folder](research/THIRD-KNOT-20261218-001/) |
 | 2026-12-18 | Do three-name flips grow a space or a tree? (`THREE-FLIP-20261218-001`) | — | [folder](research/THREE-FLIP-20261218-001/) |
 | 2026-12-18 | Do seed and grown-root step balls agree near closing weight 3.748? (`WEAVE-ROOTS-20261218-001`) | — | [folder](research/WEAVE-ROOTS-20261218-001/) |
+| 2026-12-19 | Can unrestricted growth accumulate independent uses by changing partners? (`CHANGING-PARTNERS-20261219-001`) | [closure](proofs/CHANGING-PARTNERS-20261219-001Z/CHANGING-PARTNERS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/CHANGING-PARTNERS-20261219-001/) |
 | 2026-12-19 | Can a successful joint birth keep both distinctions usable? (`KEEP-BOTH-20261219-001`) | [closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md) | [folder](research/KEEP-BOTH-20261219-001/) |
 | 2026-12-19 | How many earlier choices can one later permission need? (`NEEDED-CHOICES-20261219-001`) | [closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md) | [folder](research/NEEDED-CHOICES-20261219-001/) |
 | 2026-12-19 | Can a joint answer pass through two individually open products? (`OPEN-PRODUCTS-20261219-001`) | [closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/OPEN-PRODUCTS-20261219-001/) |

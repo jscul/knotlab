@@ -781,6 +781,10 @@ evidence: results and their status come from the records each entry links.
 | [A723](#a723--confine-each-test-to-two-actual-unspent-issues) | Confine each test to two actual unspent issues | scaffold | Assumed |
 | [A724](#a724--select-the-two-siblings-before-testing-a-return) | Select the two siblings before testing a return | scaffold | Assumed |
 | [A725](#a725--compare-the-next-split-at-matched-cost) | Compare the next split at matched cost | scaffold | Assumed |
+| [A726](#a726--ask-each-earlier-choice-through-the-same-successful-birth) | Ask each earlier choice through the same successful birth | scaffold | Assumed |
+| [A727](#a727--read-three-products-of-each-matching-and-pay-one-reserved-pair-last) | Read three products of each matching and pay one reserved pair last | scaffold | Assumed |
+| [A728](#a728--withhold-the-successful-product-from-a-positive-test) | Withhold the successful product from a positive test | scaffold | Assumed |
+| [A729](#a729--pass-through-an-intervening-third-sibling) | Pass through an intervening third sibling | scaffold | Assumed |
 
 ## Entries
 
@@ -12343,3 +12347,47 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Permute the four families and the order of construction. Compare concentrated and balanced allocations, retain all competing parts and vary the number of returns.
 - **History.**
   - 2026-12-19 · Declared for OPEN-PRODUCTS-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A726 · Ask each earlier choice through the same successful birth
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Preserve the roles of the two mixed fours per earlier choice. Compare every legal matching and require a single successful common product. A separate answer is the permission of one named continuation from that cut.
+- **Why.** An observer cannot turn two alternative permissions into one executed history.
+- **Rests on it.** KEEP-BOTH-20261219-001, the indexed response count and what is supplied to the observer.
+- **Challenge.** Exchange the families, change the order, replace all the old names and ask for multiple uses on one history.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A727 · Read three products of each matching and pay one reserved pair last
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Require odd by the same four payments on the last product and each of the two issues of the matching. Hold back a fourth cross for the common issue.
+- **Why.** This is a proposed preparation for a test of the law, not its scheduling rule.
+- **Rests on it.** KEEP-BOTH-20261219-001, the two-fours table and paid output.
+- **Challenge.** Omit an intermediate use, change which crossing issues carry answers, and test the other surviving names both before and after the fourth payment.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A728 · Withhold the successful product from a positive test
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** The alternative test can use all companions but cannot pay a name of the new product. Compare single fixed positive sequences.
+- **Why.** An inaccessible product, deleting it from the law, observing prices and reading the full table are different operations.
+- **Rests on it.** KEEP-BOTH-20261219-001, the claimed necessity at a fixed cut.
+- **Challenge.** Test crossings of two enabled inputs and allow conditional draw prices, branched trials or an earlier cut.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A729 · Pass through an intervening third sibling
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Start the next combination by spending the whole preceding product on three doubles. Allow a new matching on a crossing issue and pay a fourth cross last.
+- **Why.** This realizes serial repetition on actual products but may introduce a substitute.
+- **Rests on it.** KEEP-BOTH-20261219-001, the serial questions and the free bound for this opening.
+- **Challenge.** Vary the number of new choices, use matched Copy and Clear treatments, admit every sibling and compare arbitrary internal histories.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

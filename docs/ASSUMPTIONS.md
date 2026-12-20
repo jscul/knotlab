@@ -787,6 +787,9 @@ evidence: results and their status come from the records each entry links.
 | [A729](#a729--pass-through-an-intervening-third-sibling) | Pass through an intervening third sibling | scaffold | Assumed |
 | [A730](#a730--count-actual-use-by-the-first-draw-the-rival-cannot-make) | Count actual use by the first draw the rival cannot make | scaffold | Assumed |
 | [A731](#a731--follow-the-stock-of-unused-choices-from-a-prescribed-cut) | Follow the stock of unused choices from a prescribed cut | scaffold | Assumed |
+| [A732](#a732--carry-two-actual-issues-into-the-next-application) | Carry two actual issues into the next application | scaffold | Assumed |
+| [A733](#a733--refresh-the-groups-at-a-specified-cut) | Refresh the groups at a specified cut | scaffold | Assumed |
+| [A734](#a734--let-a-second-matching-keep-or-erase-each-earlier-choice) | Let a second matching keep or erase each earlier choice | scaffold | Assumed |
 
 ## Entries
 
@@ -12413,5 +12416,38 @@ evidence: results and their status come from the records each entry links.
 - **Why.** First touch identifies a sufficient use or a potential erasure without assuming a separate law for these names.
 - **Rests on it.** KEEP-BOTH-20261219-001, the bounded expected number of unused choices.
 - **Challenge.** Test the mutually reversed pair of fours, include every side part, and distinguish using earlier choices across many births from putting them into one birth.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A732 · Carry two actual issues into the next application
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Reserve two products of four crossings. Each round pays the remaining two original pairs separately and spends all the other crossing products. Compare separate trials with a single positive continuation.
+- **Why.** A single later product may have a compulsory substitute. Two may each be needed for a joint question.
+- **Rests on it.** KEEP-BOTH-20261219-001, the two-product return and its unrestricted-draw upper bound.
+- **Challenge.** Withhold either or both products, reorder crossings, vary the number of choices, and read one issue before the other is born.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A733 · Refresh the groups at a specified cut
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Spend both surviving fours of each stored choice in doubles. On later replacement apply the two-output integer return to all their terminal sixes. Spend other old names within independent factors.
+- **Why.** A named old copy left untouched could supply the answer.
+- **Rests on it.** KEEP-BOTH-20261219-001, the iteration with complete replacement of living names.
+- **Challenge.** Keep the fours instead, spend them in different orders, and check whether a stored choice now has several distinct positive witnesses.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A734 · Let a second matching keep or erase each earlier choice
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** After the first common product issue, use the same four names in two legal alternative payments on each earlier unit and apply Copy or Clear to the actual product.
+- **Why.** This distinguishes a later payment requiring both decisions from a report that one was present.
+- **Rests on it.** KEEP-BOTH-20261219-001, the paired-choice test and necessity of the previous product.
+- **Challenge.** Move the matching earlier, exchange roles by renaming, and make every companion available.
 - **History.**
   - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

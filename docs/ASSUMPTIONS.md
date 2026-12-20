@@ -774,6 +774,8 @@ evidence: results and their status come from the records each entry links.
 | [A716](#a716--use-the-last-two-names-for-the-common-successful-birth) | Use the last two names for the common successful birth | scaffold | Assumed |
 | [A717](#a717--separate-one-permitted-continuation-from-several-reports) | Separate one permitted continuation from several reports | scaffold | Assumed |
 | [A718](#a718--compare-serial-choices-at-a-common-payer-and-a-common-product-reference) | Compare serial choices at a common payer and a common product reference | scaffold | Assumed |
+| [A719](#a719--follow-all-fixed-even-births-using-two-names-of-the-previous-six) | Follow all fixed-even births using two names of the previous six | scaffold | Assumed |
+| [A720](#a720--charge-separately-for-each-independent-total-before-reporting-the-remaining-cost) | Charge separately for each independent total before reporting the remaining cost | scaffold | Assumed |
 
 ## Entries
 
@@ -12257,5 +12259,27 @@ evidence: results and their status come from the records each entry links.
 - **Why.** A permutation of carriers or a supplied partition may itself tell the choices.
 - **Rests on it.** PRODUCT-REUSE-20261219-001, the marked bound on the number of independent answers.
 - **Challenge.** Count the cost of separate totals, vary the matching of payers and remove names supplied by the comparison.
+- **History.**
+  - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A719 · Follow all fixed-even births using two names of the previous six
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Start from a newly issued six with only even support. Count every new issue born fixed even on any two of these names, with no priority and arbitrary other payments.
+- **Why.** Each qualifying issue is again isolated and the same test can be applied conditionally. The matched disjunction qualifies on its negative arm. The conjunction uses two slots of an intervening open six and needs a separate argument.
+- **Rests on it.** PRODUCT-REUSE-20261219-001, the bound on renewal of this direct kind.
+- **Challenge.** Allow one old name and an outsider, count an issue that becomes fixed only later, or follow two open issues with a joint restriction.
+- **History.**
+  - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A720 · Charge separately for each independent total before reporting the remaining cost
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Freeze the names and within-holder mixed groups. Compare one parity on the whole roster with a specified parity on each complete part and with a single part studied alone.
+- **Why.** A second total or its membership can tell a previous choice.
+- **Rests on it.** PRODUCT-REUSE-20261219-001, the separation price and named tests after release.
+- **Challenge.** Remove role information, leave a released pair unspent or realign the descendants by their legal menus.
 - **History.**
   - 2026-12-19 · Declared for PRODUCT-REUSE-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.

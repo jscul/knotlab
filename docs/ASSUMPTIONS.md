@@ -801,6 +801,11 @@ evidence: results and their status come from the records each entry links.
 | [A743](#a743--keep-each-alternative-growing-from-a-ready-cut) | Keep each alternative growing from a ready cut | scaffold | Assumed |
 | [A744](#a744--use-earlier-separation-to-certify-later-refusal) | Use earlier separation to certify later refusal | scaffold | Assumed |
 | [A745](#a745--keep-the-two-enabling-histories-together) | Keep the two enabling histories together | scaffold | Assumed |
+| [A746](#a746--arrange-terminal-families-at-equal-cost) | Arrange terminal families at equal cost | scaffold | Assumed |
+| [A747](#a747--read-two-successive-payments-without-old-labels) | Read two successive payments without old labels | scaffold | Assumed |
+| [A748](#a748--follow-one-continuing-part-and-its-exceptional-conditions) | Follow one continuing part and its exceptional conditions | scaffold | Assumed |
+| [A749](#a749--price-local-restriction-relative-to-ordinary-mixing) | Price local restriction relative to ordinary mixing | scaffold | Assumed |
+| [A750](#a750--supply-pooled-group-counts-and-all-present-part-sizes) | Supply pooled group counts and all present part sizes | scaffold | Assumed |
 
 ## Entries
 
@@ -12583,3 +12588,58 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Drop the matching or the common first, ask for repeated actual individual payments, or require a growing number of answers from one opening.
 - **History.**
   - 2026-12-19 · Declared for CHANGING-PARTNERS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A746 · Arrange terminal families at equal cost
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Compare multiple copies of four terminal families with the same number of mixed sixes and exact word count per part. Include a mixed odd-sized group in the part and all detached names in the weighting.
+- **Why.** A matched preparation can isolate a dependence on how the allowed signs go together.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the persistent shift in future draw rates.
+- **Challenge.** Change the family multiplicities, reveal the assignment of groups to families, and separate the price of preparation from free growth.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A747 · Read two successive payments without old labels
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** After an old separation count loss of exactly the same partners by two old names, followed immediately by service of a lost partner. Keep the old timing and name weighting.
+- **Why.** This is a measurable pair of actions without an old slot assignment.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the statistical consequence attributed to an earlier arrangement.
+- **Challenge.** Condition on part size at the later service, move the windows past complete replacements and compare every service to one selected part.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A748 · Follow one continuing part and its exceptional conditions
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use the ordinary mixed groups at a stopped launch, record the other names and the double payments that introduce extra conditions. Use accumulated reciprocal whole roster as the observation time.
+- **Why.** The cost of a hit to one member changes with the roster.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, late reconstruction and the frequency of newly made restrictions.
+- **Challenge.** Use exact local cardinality without the tracking, compare unweighted or single-stage claims, and follow a separated descendant instead.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A749 · Price local restriction relative to ordinary mixing
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Keep one total, ordinary mixing and mixing on the active sixes of the guards. Let their guarded remainders be free in the comparison. Also count actual words without that reference.
+- **Why.** Attribution of a loss needs a declared reference.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the cost of renewed guard conditions.
+- **Challenge.** Keep the same restriction on a whole opening instead or count lists of signs rather than words.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A750 · Supply pooled group counts and all present part sizes
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Ask what anonymous later payments retain after giving the observer current sizes, exact whole missing-word count and pooled sizes of interchangeable groups. Keep the choices of partners free.
+- **Why.** This charges the aggregate explanation while testing what the allocation can still do.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the information remaining after turnover.
+- **Challenge.** Supply all local group allocations or all local word counts instead, and vary the length of the gap.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

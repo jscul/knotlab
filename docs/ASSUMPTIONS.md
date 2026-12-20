@@ -811,6 +811,10 @@ evidence: results and their status come from the records each entry links.
 | [A753](#a753--score-opportunities-at-fixed-periods-in-the-continuing-part) | Score opportunities at fixed periods in the continuing part | scaffold | Assumed |
 | [A754](#a754--distinguish-a-needed-product-from-a-needed-partner) | Distinguish a needed product from a needed partner | scaffold | Assumed |
 | [A755](#a755--test-all-available-replacement-partners-until-a-later-payment-settles-the-exchange) | Test all available replacement partners until a later payment settles the exchange | scaffold | Assumed |
+| [A756](#a756--define-an-ending-by-a-change-of-actual-partners) | Define an ending by a change of actual partners | scaffold | Assumed |
+| [A757](#a757--compare-a-new-family-at-equal-local-service) | Compare a new family at equal local service | scaffold | Assumed |
+| [A758](#a758--compare-a-return-at-a-payment-with-one-seen-at-a-sampled-rank) | Compare a return at a payment with one seen at a sampled rank | scaffold | Assumed |
+| [A759](#a759--hold-the-next-first-payer-fixed-across-release-routes) | Hold the next first payer fixed across release routes | scaffold | Assumed |
 
 ## Entries
 
@@ -12703,3 +12707,47 @@ evidence: results and their status come from the records each entry links.
 - **Challenge.** Require a single donor in advance, drop the different-count test, insist on exactly equal intermediate prices, allow a double or follow a separated part.
 - **History.**
   - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A756 · Define an ending by a change of actual partners
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Follow a mixed six with a two-letter remainder that must mix whenever the six is odd. Count separately release of the intact six and release of the opposed pair. Use the original payment menus, with full words and paid order as separate controls.
+- **Why.** A label on where growth once came from need never enter a birth. A release changes which actual pairs can act.
+- **Rests on it.** RETURN-BIAS-20261219-001, the definition of a return, including the measured type and the two-draw forecast.
+- **Challenge.** Start at a newly separated pair or six, count a first local loss or classify only by what the postpayment part itself permits.
+- **History.**
+  - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A757 · Compare a new family at equal local service
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Compare an intact old mixed even six, a pair when it has issued such a six and a new even six separated directly. Keep the time spent reaching that comparison and count all other parts.
+- **Why.** The waiting price for a pair to pay can itself affect which event occurs first.
+- **Rests on it.** RETURN-BIAS-20261219-001, the scope of inheritance and the contrast between rates and the law of the subsequent choices.
+- **Challenge.** Compare at a fixed whole roster rank or permit several products to compete before the first local return.
+- **History.**
+  - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A758 · Compare a return at a payment with one seen at a sampled rank
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Read marked releases on the reciprocal roster clock of A748, as well as conditional next steps and the empirical gaps following actual releases.
+- **Why.** The same one-time counts can coexist with different patterns of returns and apparent reinforcement.
+- **Rests on it.** RETURN-BIAS-20261219-001, the proposed distribution of timings on a continuing part.
+- **Challenge.** Use a specified surviving restriction, a known empty count, whole-roster draws or a fixed initial delay instead.
+- **History.**
+  - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A759 · Hold the next first payer fixed across release routes
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** After exchanging partners at a two-letter remainder, compare the remaining letter paying first with its legal alternatives. Keep every competing first name in the pricing and compare different sizes of the other source.
+- **Why.** Both routes can then give the same isolated six, while the group supplying a partner may change the next opportunity in the original part.
+- **Rests on it.** RETURN-BIAS-20261219-001, the proposed feedback contrast and its controls.
+- **Challenge.** Let all orders compete, change the next donor group, withhold the new product and compare what happens under several alternatives sharing an earlier cause.
+- **History.**
+  - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

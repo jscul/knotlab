@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1408 current results** and 5 superseded ones, from 1048 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1417 current results** and 5 superseded ones, from 1049 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 969 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 978 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1048 epics with their closures
+- [Epics](#epics): all 1049 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -2876,6 +2876,33 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-16 · Same-origin payers decide which joint restriction occurs** (`WHOLE-CHOICES-20261216-001-D004`).
   The exactly-one-odd restriction requires and suffices for at least one same-birth receiving pair. Thus matched payer origins cannot transfer variation in this class.
   [proof P001](proofs/WHOLE-CHOICES-20261216-001B/WHOLE-CHOICES-20261216-001B-P001_transfer/proof.md), [epic closure](proofs/WHOLE-CHOICES-20261216-001Z/WHOLE-CHOICES-20261216-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · One paid product can be necessary to recover each of many independent answers** (`KEEP-BOTH-20261219-001-D001`).
+  One common name in the newly issued six can pay a specified partner exactly at the corresponding within choice. All binary answer vectors occur at linear word deficit.
+  [proof P001](proofs/KEEP-BOTH-20261219-001A/KEEP-BOTH-20261219-001A-P001_joint/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Why the new issue can be needed despite a companion substitute** (`KEEP-BOTH-20261219-001-D002`).
+  The empty setting and every singleton give identical companion-only languages. Any larger enabled set is determined by which pairs of selectors can pay together.
+  [proof P001](proofs/KEEP-BOTH-20261219-001A/KEEP-BOTH-20261219-001A-P001_joint/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A free history uses almost all the prepared choices** (`KEEP-BOTH-20261219-001-D003`).
+  The expected number never used has lower limit at least 4/81 and upper limit at most 7/3. The probability all are used stays bounded away from zero and one as the number of choices grows.
+  [proof P001](proofs/KEEP-BOTH-20261219-001B/KEEP-BOTH-20261219-001B-P001_limits/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A reached parity restriction is eventually used or erased** (`KEEP-BOTH-20261219-001-D004`).
+  The probability of t draws without a missing payment on the rival or identical tables is at most (N/(N+4t))^(2/3) from N names. This also bounds survival on the less permissive arm for the specific two-four choices.
+  [proof P001](proofs/KEEP-BOTH-20261219-001B/KEEP-BOTH-20261219-001B-P001_limits/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A single new output leaves a common substitute for every earlier choice** (`KEEP-BOTH-20261219-001-D005`).
+  Some survivor outside the last issue reproduces the earlier six’s entire set of payable partners among the old external names. It need not reproduce their prices or other continuations.
+  [proof P001](proofs/KEEP-BOTH-20261219-001C/KEEP-BOTH-20261219-001C-P001_reuse/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A further product can be essential to a combined reading despite individual bypasses** (`KEEP-BOTH-20261219-001-D006`).
+  Two payments avoiding the new product detect Copy and a specified old choice. No one list avoiding it detects Copy and at least one old choice over all settings.
+  [proof P001](proofs/KEEP-BOTH-20261219-001C/KEEP-BOTH-20261219-001C-P001_reuse/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Two actual products can be necessary again after complete replacement** (`KEEP-BOTH-20261219-001-D007`).
+  All individual permissions survive. Either product can answer each separate question, but one list demanding a new choice and some earlier choice needs both prior products and both new products.
+  [proof P001](proofs/KEEP-BOTH-20261219-001D/KEEP-BOTH-20261219-001D-P001_parts/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Exact positive questions for the retained pair** (`KEEP-BOTH-20261219-001-D008`).
+  With both, a nonconstant response requires all of one set of choices and optionally some member of a second disjoint set. With one only conjunctions remain, and with neither these need at least two indices.
+  [proof P001](proofs/KEEP-BOTH-20261219-001D/KEEP-BOTH-20261219-001D-P001_parts/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Every nonoverlapping line of these two-product returns ends almost surely** (`KEEP-BOTH-20261219-001-D009`).
+  Even with reordered original payments the probability of n completed returns is at most (68/231)^n. Each prescribed finite instance occurs infinitely often almost surely on separate released starts.
+  [proof P001](proofs/KEEP-BOTH-20261219-001D/KEEP-BOTH-20261219-001D-P001_parts/proof.md), [epic closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md)
 - **2026-12-19 · Four payments can jointly remove one missing word, five cannot** (`NEEDED-CHOICES-20261219-001-D001`).
   A loss needing all k payments requires a single condition on at least k plus one independent parities. Four payments attain the maximum, even though just two groups of interchangeable names suffice.
   [proof P001](proofs/NEEDED-CHOICES-20261219-001A/NEEDED-CHOICES-20261219-001A-P001_word_loss/proof.md), [epic closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md)
@@ -5414,6 +5441,7 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-18 | Does a name taken by a third knot let growth read inside a hank? (`THIRD-KNOT-20261218-001`) | — | [folder](research/THIRD-KNOT-20261218-001/) |
 | 2026-12-18 | Do three-name flips grow a space or a tree? (`THREE-FLIP-20261218-001`) | — | [folder](research/THREE-FLIP-20261218-001/) |
 | 2026-12-18 | Do seed and grown-root step balls agree near closing weight 3.748? (`WEAVE-ROOTS-20261218-001`) | — | [folder](research/WEAVE-ROOTS-20261218-001/) |
+| 2026-12-19 | Can a successful joint birth keep both distinctions usable? (`KEEP-BOTH-20261219-001`) | [closure](proofs/KEEP-BOTH-20261219-001Z/KEEP-BOTH-20261219-001Z-P001_conclusions/proof.md) | [folder](research/KEEP-BOTH-20261219-001/) |
 | 2026-12-19 | How many earlier choices can one later permission need? (`NEEDED-CHOICES-20261219-001`) | [closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md) | [folder](research/NEEDED-CHOICES-20261219-001/) |
 | 2026-12-19 | Can a joint answer pass through two individually open products? (`OPEN-PRODUCTS-20261219-001`) | [closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/OPEN-PRODUCTS-20261219-001/) |
 | 2026-12-19 | Can a successful joint birth supply a necessary next input? (`PRODUCT-REUSE-20261219-001`) | [closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md) | [folder](research/PRODUCT-REUSE-20261219-001/) |

@@ -1,0 +1,22 @@
+# Independent answers after a successful combination
+
+## Scope of the result
+
+Start at the one eight accepting the odd words and the two constants. Use two old names and the other six of the same rule at every payment, projecting away both old names. We reason on the missing words. These stand for restrictions. Their signs describe sets of words. No executor supplies a letter, a sign or the result of a test. A positive list is a prescribed finite succession of named payments, answered by its feasibility. Alternative legal histories vary how the same available names pay. The free weighting is uniform eligible first name, then uniform legal partner, with all other parts competing.
+
+**Conclusion.** The same successful product can be needed for each of two separately usable older answers. A further actual birth can itself be needed for a new combined answer. A pair can be returned carrying arbitrarily many earlier distinctions through arbitrary finite prescribed repetition and complete turnover. Both of its members can be necessary again. There is a precise obstruction to autonomous repetition of these prescriptions. The model does not settle whether every form of richer renewal must end.
+
+## Claims and checks
+
+| Evidence | Positive result | Strongest countercheck |
+|---|---|---|
+| [One paid product](../../KEEP-BOTH-20261219-001A/KEEP-BOTH-20261219-001A-P001_joint/proof.md) | m independent matchings, all 2ᵐ indexed responses through the same birth, even when all previous names are spent | Before that birth other names can do it. Without its involvement at the cut, zero and every singleton have identical positive languages. More than one enabled choice permits a companion conjunction. Prices still differ. |
+| [One free continuation](../../KEEP-BOTH-20261219-001B/KEEP-BOTH-20261219-001B-P001_limits/proof.md) | A parity restriction resolves almost surely on the more permissive history. From all within, expected unused choices stay bounded with upper limit 7/3 | Early erasure prevents certainty of using all choices. Their uses may be distributed over many births, only six of which can directly spend the original six names. |
+| [Using the actual output again](../../KEEP-BOTH-20261219-001C/KEEP-BOTH-20261219-001C-P001_reuse/proof.md) | Two matched successful treatments give a one-list aggregate that needs the later product | Every common nonempty internal replacement leaves one other survivor giving all the old offers. Even a particular paired conjunction has a two-payment bypass. |
+| [Two products](../../KEEP-BOTH-20261219-001D/KEEP-BOTH-20261219-001D-P001_parts/proof.md) | Every positive test is classified. One history can require a new choice and at least one old choice, needing both of the older returned products | Either product suffices on separate trials. A fixed list cannot demand two disjoint two-choice disjunctions at this cut. Full turnovers enlarge the roster. Any n complete nonoverlapping returns from a nominated pair cost at most (68/231)ⁿ under free weighting. |
+
+Each bound and construction is justified in the linked proof, including the exact reductions to restoration of actual words. The finite replays check named alternatives. They do not discharge the all-length claims. The [initial](../../../research/KEEP-BOTH-20261219-001/preregistration.md), [free-use](../../../research/KEEP-BOTH-20261219-001/usage.md) and [pair](../../../research/KEEP-BOTH-20261219-001/further.md) tests were fixed separately. Controls include a missing intermediate reader, an exchanged role, opposed choices with equal unmarked counts and an arbitrary internal replacement. The answers concern indexed questions. The comparison that removes marks is explicitly weaker.
+
+## Premises and limits
+
+Compatibility determines which two restorations must be present **given** the rule. It explains the new prohibitions and permission differences. Closure under births, choice of the eight, spending two names, forgetting both, the positive observation and the weighting are separate premises. Nothing in consistency alone demands even the first payment. The comparison does not use a count of ancestors, a long parity, a word deficit or an assigned name as proof of independent use. Separate recovered answers cost growing whole-word restriction here. The free proof starts with many supplied choices. Repeated releases and any finite legal prescription are compatible with the almost sure end of every individual nonoverlapping line. No assertion about an infinite native knot or physically realized time follows.

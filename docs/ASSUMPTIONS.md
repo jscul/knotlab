@@ -780,6 +780,7 @@ evidence: results and their status come from the records each entry links.
 | [A722](#a722--force-either-sign-requirement-by-reading-a-matched-disjunction) | Force either sign requirement by reading a matched disjunction | scaffold | Assumed |
 | [A723](#a723--confine-each-test-to-two-actual-unspent-issues) | Confine each test to two actual unspent issues | scaffold | Assumed |
 | [A724](#a724--select-the-two-siblings-before-testing-a-return) | Select the two siblings before testing a return | scaffold | Assumed |
+| [A725](#a725--compare-the-next-split-at-matched-cost) | Compare the next split at matched cost | scaffold | Assumed |
 
 ## Entries
 
@@ -12329,5 +12330,16 @@ evidence: results and their status come from the records each entry links.
 - **Why.** This ensures a common surviving pair and tests what the intervening groups can jointly do after complete replacement.
 - **Rests on it.** OPEN-PRODUCTS-20261219-001, one prescribed return and its repetition.
 - **Challenge.** Change the siblings and payment order, omit each intermediate test and allow companions to substitute. Compare with free first and partner choices.
+- **History.**
+  - 2026-12-19 · Declared for OPEN-PRODUCTS-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.
+
+### A725 · Compare the next split at matched cost
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Distribute the same number of successful returns among four initial issues of odd total. Use the allocations proportional to (11,1,6,6) and (10,2,9,3). Count only the change in the number of parts after a free payment.
+- **Why.** The sums and sums of triple products can agree despite different family sizes. This controls the old word count and all immediate offers.
+- **Rests on it.** OPEN-PRODUCTS-20261219-001, the matched large split and its conditional probability.
+- **Challenge.** Permute the four families and the order of construction. Compare concentrated and balanced allocations, retain all competing parts and vary the number of returns.
 - **History.**
   - 2026-12-19 · Declared for OPEN-PRODUCTS-20261219-001, testing repeated use and separate answers under the unchanged eight-name law.

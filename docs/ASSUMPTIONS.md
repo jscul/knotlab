@@ -817,6 +817,7 @@ evidence: results and their status come from the records each entry links.
 | [A759](#a759--hold-the-next-first-payer-fixed-across-release-routes) | Hold the next first payer fixed across release routes | scaffold | Assumed |
 | [A760](#a760--distinguish-an-inherited-table-from-a-new-effect-of-division) | Distinguish an inherited table from a new effect of division | scaffold | Assumed |
 | [A761](#a761--compare-one-separated-part-with-the-same-names-at-fixed-earlier-exterior) | Compare one separated part with the same names at fixed earlier exterior | scaffold | Assumed |
+| [A762](#a762--choose-a-descendant-using-the-observed-history) | Choose a descendant using the observed history | scaffold | Assumed |
 
 ## Entries
 
@@ -12773,5 +12774,16 @@ evidence: results and their status come from the records each entry links.
 - **Why.** Each old exterior setting supplies a candidate explanation. An observed projection, an intersection of two answers and one such setting need not agree.
 - **Rests on it.** RETURN-BIAS-20261219-001, the test of whether division makes a new table on old names.
 - **Challenge.** Keep all settings possible instead. Require a payment witnessing the difference and check whether it could have been made earlier.
+- **History.**
+  - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A762 · Choose a descendant using the observed history
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** At each division let a declared rule follow one child using the past and present only. Read every fixed-length family history from each entrance into the independent mixed even six.
+- **Why.** This tests inheritance along one succession. Looking into a future before deciding which part to count can bias the apparent response.
+- **Rests on it.** RETURN-BIAS-20261219-001, the descent theorem and its prediction at repeated sixes.
+- **Challenge.** Allow a bounded delay, compare direct releases with redemptions and examine how choosing among daughters after seeing their payments changes the forecast.
 - **History.**
   - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

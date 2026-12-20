@@ -806,6 +806,10 @@ evidence: results and their status come from the records each entry links.
 | [A748](#a748--follow-one-continuing-part-and-its-exceptional-conditions) | Follow one continuing part and its exceptional conditions | scaffold | Assumed |
 | [A749](#a749--price-local-restriction-relative-to-ordinary-mixing) | Price local restriction relative to ordinary mixing | scaffold | Assumed |
 | [A750](#a750--supply-pooled-group-counts-and-all-present-part-sizes) | Supply pooled group counts and all present part sizes | scaffold | Assumed |
+| [A751](#a751--count-choices-for-the-same-birth-on-all-settings) | Count choices for the same birth on all settings | scaffold | Assumed |
+| [A752](#a752--share-the-order-even-after-acceptance) | Share the order even after acceptance | scaffold | Assumed |
+| [A753](#a753--score-opportunities-at-fixed-periods-in-the-continuing-part) | Score opportunities at fixed periods in the continuing part | scaffold | Assumed |
+| [A754](#a754--distinguish-a-needed-product-from-a-needed-partner) | Distinguish a needed product from a needed partner | scaffold | Assumed |
 
 ## Entries
 
@@ -12641,5 +12645,49 @@ evidence: results and their status come from the records each entry links.
 - **Why.** This charges the aggregate explanation while testing what the allocation can still do.
 - **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the information remaining after turnover.
 - **Challenge.** Supply all local group allocations or all local word counts instead, and vary the length of the gap.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A751 · Count choices for the same birth on all settings
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use disjoint matched triple records from a continuing part. Require an actual paid pair to fail on every nonempty subset of their changes. Also test each individually with a fresh partner.
+- **Why.** Each input must have its own legal alternative. A single yes or no can combine many inputs without retaining each answer.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the meaning of necessity and separate answers at the test cut.
+- **Challenge.** Insist on the identical intervening list for all settings, hold names aside, and test every simultaneous change.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A752 · Share the order even after acceptance
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Use the same first name and the same full random order across all histories, relative to actual. Identify the two surviving displaced partners and match fresh names by slot. Observe a candidate q just after the accepted name, then follow its new issue.
+- **Why.** This keeps exact marginal drawing and makes later comparisons possible after different choices of partner.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the comparison-dependent accumulation of necessary responses.
+- **Challenge.** Change only the hidden part of the order. Compare all orders representing the same actual payments. Withhold q or change the correspondence.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A753 · Score opportunities at fixed periods in the continuing part
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** At each sufficiently stocked observation use one q chosen before drawing, short predetermined periods and all eligible tuples of candidates. Keep every competitor and count failures.
+- **Why.** No later success chooses an observer or source retrospectively.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the recurrence of finite tests of any fixed length on one continuing part.
+- **Challenge.** Predetermine one tuple only, demand a single expanding line, or require a lower bound uniform in the number of choices.
+- **History.**
+  - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A754 · Distinguish a needed product from a needed partner
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Keep one first payer fixed, compare another successful partner and ask what the issue permits without the alternative partners’ source groups. Test both contributors and permit all other companions.
+- **Why.** A difference at surviving source names can persist without a separate contribution in the new product.
+- **Rests on it.** COLLECTIVE-RENEWAL-20261219-001, the obstruction to joint inheritance and its scope.
+- **Challenge.** Remove the withholding, compare different group sizes, ask for prices and try alternatives that are not permutations.
 - **History.**
   - 2026-12-19 · Declared for COLLECTIVE-RENEWAL-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

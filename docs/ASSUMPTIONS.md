@@ -785,6 +785,8 @@ evidence: results and their status come from the records each entry links.
 | [A727](#a727--read-three-products-of-each-matching-and-pay-one-reserved-pair-last) | Read three products of each matching and pay one reserved pair last | scaffold | Assumed |
 | [A728](#a728--withhold-the-successful-product-from-a-positive-test) | Withhold the successful product from a positive test | scaffold | Assumed |
 | [A729](#a729--pass-through-an-intervening-third-sibling) | Pass through an intervening third sibling | scaffold | Assumed |
+| [A730](#a730--count-actual-use-by-the-first-draw-the-rival-cannot-make) | Count actual use by the first draw the rival cannot make | scaffold | Assumed |
+| [A731](#a731--follow-the-stock-of-unused-choices-from-a-prescribed-cut) | Follow the stock of unused choices from a prescribed cut | scaffold | Assumed |
 
 ## Entries
 
@@ -12389,5 +12391,27 @@ evidence: results and their status come from the records each entry links.
 - **Why.** This realizes serial repetition on actual products but may introduce a substitute.
 - **Rests on it.** KEEP-BOTH-20261219-001, the serial questions and the free bound for this opening.
 - **Challenge.** Vary the number of new choices, use matched Copy and Clear treatments, admit every sibling and compare arbitrary internal histories.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A730 · Count actual use by the first draw the rival cannot make
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Compare a free named history from all-within with each single across replacement. Count use at the first refusal under the replacement, and erasure on exact equality if earlier.
+- **Why.** The two arms need not give an identical price to the same possible payment.
+- **Rests on it.** KEEP-BOTH-20261219-001, an unrestricted bound on retaining an unresolved choice.
+- **Challenge.** Compare price differences before refusal, reverse the drawn history and test a difference without a fixed parity requirement.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A731 · Follow the stock of unused choices from a prescribed cut
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Start with m processed choices and the one actual successful issue. The later drawing is unrestricted. Track a choice until the first payment on any one of its eight current names.
+- **Why.** First touch identifies a sufficient use or a potential erasure without assuming a separate law for these names.
+- **Rests on it.** KEEP-BOTH-20261219-001, the bounded expected number of unused choices.
+- **Challenge.** Test the mutually reversed pair of fours, include every side part, and distinguish using earlier choices across many births from putting them into one birth.
 - **History.**
   - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

@@ -815,6 +815,7 @@ evidence: results and their status come from the records each entry links.
 | [A757](#a757--compare-a-new-family-at-equal-local-service) | Compare a new family at equal local service | scaffold | Assumed |
 | [A758](#a758--compare-a-return-at-a-payment-with-one-seen-at-a-sampled-rank) | Compare a return at a payment with one seen at a sampled rank | scaffold | Assumed |
 | [A759](#a759--hold-the-next-first-payer-fixed-across-release-routes) | Hold the next first payer fixed across release routes | scaffold | Assumed |
+| [A760](#a760--distinguish-an-inherited-table-from-a-new-effect-of-division) | Distinguish an inherited table from a new effect of division | scaffold | Assumed |
 
 ## Entries
 
@@ -12749,5 +12750,16 @@ evidence: results and their status come from the records each entry links.
 - **Why.** Both routes can then give the same isolated six, while the group supplying a partner may change the next opportunity in the original part.
 - **Rests on it.** RETURN-BIAS-20261219-001, the proposed feedback contrast and its controls.
 - **Challenge.** Let all orders compete, change the next donor group, withhold the new product and compare what happens under several alternatives sharing an earlier cause.
+- **History.**
+  - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A760 · Distinguish an inherited table from a new effect of division
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** Compare four legal orders with a common last payment releasing one part from its sister. Check joint use only after every arrival name in the tested part pays.
+- **Why.** A division can preserve earlier relationships with no transfer from the names that leave. A competing part can change the delay or even which part looks smaller.
+- **Rests on it.** RETURN-BIAS-20261219-001, the larger-daughter test and its interpretation.
+- **Challenge.** Change the sister size, withhold the splitting product, compare what the tested names could do together before division and eliminate all common fixed exterior signs.
 - **History.**
   - 2026-12-19 · Declared for RETURN-BIAS-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

@@ -8237,6 +8237,20 @@ So holes come in two kinds:
     Every such line ends almost surely. A group that can carry both signs
     in between is a different possibility.
 
+    [Two open groups](../research/OPEN-PRODUCTS-20261219-001/decision.md) can differ in what they can do
+    together, even when every possible use of either alone agrees. Spend the
+    six names of a successful birth in three pairs. Any two of their products
+    can pass that earlier answer on. But the third product can already give
+    it away. If the old group could be odd, either of the two outputs can
+    be odd. They cannot be odd together.
+
+    Repeat on both. More groups can now give the answer. Only one of them
+    can give it on the same history. There is a way to tell how the answers
+    are shared. Give the same number of possibilities to two preparations
+    with the same sizes and exactly the same available pairs. One free birth
+    can divide the names into many more independent parts in just one of the
+    preparations. The law can use which possibilities coexist.
+
 ## Testing ideas
 
 The [knot laboratory](../tools/knotlab/README.md) computes every verdict above

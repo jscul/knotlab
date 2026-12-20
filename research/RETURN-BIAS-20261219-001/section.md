@@ -1,0 +1,7 @@
+# Can a separating payment supply a new restriction on older names?
+
+This additional proof test follows the last question in the [initial design](preregistration.md). The proposed answers below came from hand arguments and the design challenge. Freeze them before checking. No simulation or fitting. Keep both payment orders and all competitors of the original eight-name law.
+
+For one complete part made solely of survivors immediately after a payment, ask whether **one** fixed exterior in the earlier missing table gives exactly that table on the survivors. Try the reduced description by parity with at most two excluded words per constraint. Seek a failure with several old parts taken together, trying the two triples crossed at the fourth payment after the seed issues. Test at least one next payment on those survivors.
+
+Across many payments, try a separate mixed even six, a double and a four-payment odd test on its issue. Hold the last first payer fixed and change the partner. Compare the old four names with every initial nonempty section using both the whole table and a list asking for an even pair. Test if any new successful list internal to the old names and its own new products could have become possible only through these other payments. Include a control using newly issued names. Stop at proof or counterexample to each claim. Compare prices with permissions. An exterior setting is our comparison, never a change to the actual draw.

@@ -5,7 +5,7 @@ own language. Each entry gives the date it was recorded, its statement, and link
 support it. The documents that define the working perspective are in [docs/](docs/), starting with
 [docs/KNOT_INTUITION.md](docs/KNOT_INTUITION.md); [INTUITIONS.md](INTUITIONS.md) is a shorter introduction.
 
-**1432 current results** and 5 superseded ones, from 1051 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
+**1441 current results** and 5 superseded ones, from 1052 research epics, plus 6 notes. The records are published exactly as they stand in our research workspace, so the hashes in their
 manifests still verify. None has been reviewed by a human expert; AI agents produced most of this work under the
 direction of the repository owner. Where a statement awaits a qualification, the entry says so. New epics appear here
 automatically when they close.
@@ -19,7 +19,7 @@ How to read an entry:
 
 ## Lines of work
 
-- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 993 results
+- [Foundations: the knot and its readings](#foundations-the-knot-and-its-readings): 1002 results
 - [Holes, depth and Tseitin proof complexity](#holes-depth-and-tseitin-proof-complexity): 38 results
 - [Composing like cycles: the algebra of knots](#composing-like-cycles-the-algebra-of-knots): 14 results
 - [Native complexity: hubs, counting and approximation](#native-complexity-hubs-counting-and-approximation): 56 results
@@ -31,7 +31,7 @@ How to read an entry:
 - [Res(⊕) follow-ups](#res-follow-ups): 2 results
 - [Other results](#other-results): 34 results
 - [Notes](#notes): 6 self-contained notes
-- [Epics](#epics): all 1051 epics with their closures
+- [Epics](#epics): all 1052 epics with their closures
 
 ## Foundations: the knot and its readings
 
@@ -3023,6 +3023,33 @@ The knot test, what knots hide and remember, holes, choice, and where emergence 
 - **2026-12-19 · Allowing even one original payer still gives almost sure extinction** (`PRODUCT-REUSE-20261219-001-D011`).
   An exact upper estimate gives fewer than 0.9974 children on average and almost surely no endless such line. An intervening open generation lies outside this count.
   [proof P001](proofs/PRODUCT-REUSE-20261219-001E/PRODUCT-REUSE-20261219-001E-P001_extension/proof.md), [epic closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · An infinite succession through the first released intact six** (`RETURN-BIAS-20261219-001-D001`).
+  Almost surely depth grows as log global rank divided by four times the mean auxiliary delay. Each link has the same full starting table, and substitution also preserves joint family futures at matched cuts.
+  [proof P001](proofs/RETURN-BIAS-20261219-001A/RETURN-BIAS-20261219-001A-P001_joint/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Observing the creating double gives information that observing a departure alone loses** (`RETURN-BIAS-20261219-001-D002`).
+  Old-six and opposed-pair departures have independent limiting Poisson streams, with rates in ratio one to three. A tagged new guard changes the conditional survival probability by an explicit factor.
+  [proof P001](proofs/RETURN-BIAS-20261219-001B/RETURN-BIAS-20261219-001B-P001_limits/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Return probabilities can change in either direction at the same restart** (`RETURN-BIAS-20261219-001-D003`).
+  After matching separated sixes, the continuing groups can suppress, promote or preserve the chance of the next old-six release. Two ordinary doubles in the wait can reverse the local sign while leaving the global sign unchanged.
+  [proof P001](proofs/RETURN-BIAS-20261219-001C/RETURN-BIAS-20261219-001C-P001_reuse/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Remote consequences of a changed return and a limit on direct repetition** (`RETURN-BIAS-20261219-001-D004`).
+  A change in a matched return can still affect paid events through turnover. Only finitely many sufficiently late endings can feed another intact-six release through any fixed direct descent depth in the same continuing part.
+  [proof P001](proofs/RETURN-BIAS-20261219-001C/RETURN-BIAS-20261219-001C-P001_reuse/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Two independent choices remain jointly usable in one released part** (`RETURN-BIAS-20261219-001-D005`).
+  One later pair pays only when both earlier choices were within their groups. The records also work before release and a sister payment can replace that release.
+  [proof P001](proofs/RETURN-BIAS-20261219-001D/RETURN-BIAS-20261219-001D-P001_parts/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · Different endings after equally priced divisions of the same sizes** (`RETURN-BIAS-20261219-001-D006`).
+  The chance of any old-six departure on the very next global draw is one in thirteen or zero. The two possible fourteen-name daughters already existed as different sections of the former table.
+  [proof P001](proofs/RETURN-BIAS-20261219-001E/RETURN-BIAS-20261219-001E-P001_extension/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A separating birth can only select an earlier section for each single part of survivors** (`RETURN-BIAS-20261219-001-D007`).
+  Either restoration yields an exact earlier section for each single part made of older names. This can fail for two together or after five payments, but no exterior list newly permits an internal list on untouched names and its own receipts.
+  [proof P001](proofs/RETURN-BIAS-20261219-001F/RETURN-BIAS-20261219-001F-P001_delay/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · One observed descent must keep growing in one part or return to the same six** (`RETURN-BIAS-20261219-001-D008`).
+  Almost surely either it eventually follows a largest growing part or a positive lower fraction of bounded visits are to the same mixed even six. Trials can require complete replacement of the bounded opening family including discarded siblings.
+  [proof P001](proofs/RETURN-BIAS-20261219-001G/RETURN-BIAS-20261219-001G-P001_descent/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
+- **2026-12-19 · A delayed choice of which part to follow can change a long-run response** (`RETURN-BIAS-20261219-001-D009`).
+  Past-only selection gives the same fresh empirical law even on repeated entrance routes. Looking three services ahead can raise the second-service cross frequency above eight in fifteen on one succession without changing a single payment.
+  [proof P001](proofs/RETURN-BIAS-20261219-001G/RETURN-BIAS-20261219-001G-P001_descent/proof.md), [epic closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md)
 
 ## Holes, depth and Tseitin proof complexity
 
@@ -5492,4 +5519,5 @@ Each epic's closure proof lists its tickets, their outcomes and its recommendati
 | 2026-12-19 | How many earlier choices can one later permission need? (`NEEDED-CHOICES-20261219-001`) | [closure](proofs/NEEDED-CHOICES-20261219-001Z/NEEDED-CHOICES-20261219-001Z-P001_conclusions/proof.md) | [folder](research/NEEDED-CHOICES-20261219-001/) |
 | 2026-12-19 | Can a joint answer pass through two individually open products? (`OPEN-PRODUCTS-20261219-001`) | [closure](proofs/OPEN-PRODUCTS-20261219-001Z/OPEN-PRODUCTS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/OPEN-PRODUCTS-20261219-001/) |
 | 2026-12-19 | Can a successful joint birth supply a necessary next input? (`PRODUCT-REUSE-20261219-001`) | [closure](proofs/PRODUCT-REUSE-20261219-001Z/PRODUCT-REUSE-20261219-001Z-P001_conclusions/proof.md) | [folder](research/PRODUCT-REUSE-20261219-001/) |
+| 2026-12-19 | Can what growth releases change its next return? (`RETURN-BIAS-20261219-001`) | [closure](proofs/RETURN-BIAS-20261219-001Z/RETURN-BIAS-20261219-001Z-P001_conclusions/proof.md) | [folder](research/RETURN-BIAS-20261219-001/) |
 

@@ -790,6 +790,7 @@ evidence: results and their status come from the records each entry links.
 | [A732](#a732--carry-two-actual-issues-into-the-next-application) | Carry two actual issues into the next application | scaffold | Assumed |
 | [A733](#a733--refresh-the-groups-at-a-specified-cut) | Refresh the groups at a specified cut | scaffold | Assumed |
 | [A734](#a734--let-a-second-matching-keep-or-erase-each-earlier-choice) | Let a second matching keep or erase each earlier choice | scaffold | Assumed |
+| [A735](#a735--balance-each-enabled-choice-with-its-opposite) | Balance each enabled choice with its opposite | scaffold | Assumed |
 
 ## Entries
 
@@ -12449,5 +12450,16 @@ evidence: results and their status come from the records each entry links.
 - **Why.** This distinguishes a later payment requiring both decisions from a report that one was present.
 - **Rests on it.** KEEP-BOTH-20261219-001, the paired-choice test and necessity of the previous product.
 - **Challenge.** Move the matching earlier, exchange roles by renaming, and make every companion available.
+- **History.**
+  - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.
+
+### A735 · Balance each enabled choice with its opposite
+
+**Assumed** · 2026-12-19 · scaffold
+
+- **Statement.** For a comparison inside the full set of legal choices, use two units per independent input and prescribe complementary choices. A positive reading may suppress the additional units.
+- **Why.** This matches unmarked sizes and word counts at the cut. The roles are still supplied.
+- **Rests on it.** KEEP-BOTH-20261219-001, the comparison of one combined question under matched sizes.
+- **Challenge.** Exchange the two roles, remove the extra units, allow separate trials and test what persists with unmarked roles.
 - **History.**
   - 2026-12-19 · Declared for KEEP-BOTH-20261219-001, testing independent recovery and another combination under the unchanged eight-name law.

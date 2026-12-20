@@ -8272,6 +8272,19 @@ So holes come in two kinds:
     returns ends. We still need to know whether growth can keep making the conditions it needs
     for richer combinations without our choice of payments.
 
+    [Changing partners](../research/CHANGING-PARTNERS-20261219-001/decision.md).
+    Change either of two earlier payments and let every history keep
+    choosing. A meeting can require both earlier choices again and again,
+    with fresh names each time. Two other meetings still tell the choices
+    apart, even immediately afterwards. More such pairs accumulate in one
+    continuing part. Each comparison keeps the first name and the order
+    of candidates common. In a changed history the new issue cannot meet
+    anyone outside the first payer’s separate family. Exchange
+    the partners of two successive ordinary payments on four different
+    groups and every later word stays the same. So which earlier choices
+    make a meeting possible and which exact pairing its result preserves
+    are different questions.
+
 ## Testing ideas
 
 The [knot laboratory](../tools/knotlab/README.md) computes every verdict above

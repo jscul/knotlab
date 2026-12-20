@@ -8218,6 +8218,25 @@ So holes come in two kinds:
     sequence of linked uses almost surely ends. The open test is whether the
     product of a joint use can renew the conditions for a richer use of its own.
 
+    [A successful product](../research/PRODUCT-REUSE-20261219-001/decision.md) can itself supply the
+    next use. Keep the two names paying for the new group fixed. Each earlier
+    choice is legal, the birth always happens on the prescribed history, yet
+    its own six names can make a later pair possible only when both earlier
+    conditions hold. A companion from one generation earlier offers a bypass.
+
+    Giving a separate answer to each question costs more. Suppose one of two
+    new groups must leave and the other can still meet a reserve. Just saying
+    who stayed can give away a whole answer. At one overall parity we can count
+    that cost. Requiring each group of six to be mixed leaves 62 words. Requiring
+    even as well leaves 30. A spare triple can fit the overall parity either way.
+
+    The same successful birth need not keep renewing its kind. Follow every
+    new group born with only even missing words, allowing it to spend just one
+    of the six original names. Under a uniform eligible first name and then a
+    uniform legal partner, fewer than one such child is expected per group.
+    Every such line ends almost surely. A group that can carry both signs
+    in between is a different possibility.
+
 ## Testing ideas
 
 The [knot laboratory](../tools/knotlab/README.md) computes every verdict above
